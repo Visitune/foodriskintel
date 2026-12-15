@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:35:15.511201",
+ "generated_at": "2026-12-15T03:10:09.470707",
  "extractions": [
   {
    "id": "january-2024",
@@ -26473,6 +26473,1161 @@
      "date": "2026-06-30",
      "urls": [
       "https://www.urdupoint.com/en/pakistan/pfa-seals-5-food-units-lodges-fir-against-mi-2212025.html"
+     ]
+    }
+   ],
+   "errors": [],
+   "status": "ok"
+  },
+  {
+   "id": "july-august-2026",
+   "months": [
+    "2026-07",
+    "2026-08"
+   ],
+   "pdf_url": "https://knowledge-for-policy.ec.europa.eu/sites/default/files/202607_EN_1.pdf",
+   "pdf_fr_url": "https://knowledge-for-policy.ec.europa.eu/sites/default/files/202607_FR.pdf",
+   "publication_url": "https://knowledge-for-policy.ec.europa.eu/publication/food-fraud-summary-july-august-2026",
+   "incidents": [
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Fish and fish products",
+      "Cephalopods and products thereof",
+      "Crustaceans and products thereof",
+      "Bivalve molluscs and products thereof",
+      "Other food product / mixed"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Record tampering Product related dates, records and information Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Italian authorities seized approximately 600 kg of seafood, including squid, cuttlefish, shrimp, sardines, swordfish, mussels, clams and mixed seafood, from two vehicles in Trapani. The products lacked mandatory traceability documentation and did not comply with labelling requirements. Veterinary inspectors declared the entire consignment unfit for human consumption",
+     "date": "2026-07-02",
+     "urls": [
+      "https://trapanioggi.it/trapani-sequestrati-oltre-600-chili-di-prodotto-ittico-non-idoneo-al-consumo-umano/"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Fish and fish products"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Record tampering Product related dates, records and information"
+     ],
+     "description": "Italian authorities seized approximately 2 t of expired or untraceable fish products during Operation Naxos in north-eastern Italy. The operation involved 32 inspections, including restaurants along the Veneto coast and Lake Garda, covering Lombardy, Veneto, Trentino-Alto Adige and FriuliVenezia Giulia 1 Food Fraud Monthly Report",
+     "date": "2026-07-02",
+     "urls": [
+      "https://www.pubblicitaitalia.com/en/pesce/news/pesce-scaduto-o-non-tracciato-sequestrate-2-ton-nel-nord-est"
+     ]
+    },
+    {
+     "countries": [
+      "Bolivia"
+     ],
+     "categories": [],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities in Bolivia seized adulterated meat that had been artificially coloured with blood to improve its appearance and mislead consumers about its quality and freshness. During an inspection at Los Pozos Central market in Santa Cruz de la Sierra, municipal authorities seized approximately 40 kg of meat products and 100 l of blood",
+     "date": "2026-07-03",
+     "urls": [
+      "https://www.reduno.com.bo/noticias/decomisan-carne-adulterada-usaban-sangre-para-tenir-la-carne-202673233014"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Cereals and bakery products"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Other non-compliances (implicit claim violations) Diversion"
+     ],
+     "description": "Authorities seized 32 t of rice intended for distribution through the Public Distribution System (PDS) in Chittoor. Five individuals were arrested in connection with the suspected illegal diversion of subsidised rice",
+     "date": "2026-07-03",
+     "urls": [
+      "https://www.thehindu.com/news/national/andhra-pradesh/32-tonnes-of-pds-rice-seized-five-held-in-chittoor/article71179306.ece"
+     ]
+    },
+    {
+     "countries": [
+      "Spain"
+     ],
+     "categories": [
+      "Fish and fish products"
+     ],
+     "fraud_types": [
+      "illegal trade"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized 622 kg of illegally caught bluefin tuna without traceability in Barbate",
+     "date": "2026-07-03",
+     "urls": [
+      "http://www.gentedigital.es/cadiz/noticia/4356793/sucesos--intervenidos-622-kilos-de-atunes-rojos-pescados-ilegalmente-y-sin-trazabilidad-en-barbate/"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Milk and milk products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities intercepted a vehicle transporting 5 000 l of milk at a motorway toll plaza in Rawalpindi. Approximately 2 800 l of milk adulterated with water were detected and destroyed on-site",
+     "date": "2026-07-03",
+     "urls": [
+      "https://www.app.com.pk/punjab/food-authorities-destroy-2800-liters-of-adulterated-milk-rs-50000-fine-imposed/"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Cereals and bakery products"
+     ],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Police seized 2 t of expired noodles in Gummidipoondi. The products were being transferred between two lorries at Sooravali Kandigai village. Police seized both vehicles and launched an investigation to determine the intended destination and reasons for the nighttime operation 2 Food Fraud Monthly Report",
+     "date": "2026-07-03",
+     "urls": [
+      "https://www.dtnext.in/news/chennai/police-seize-2-tonnes-of-expired-noodles-in-gummidipoondi"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Cocoa and cocoa preparations, coffee and tea",
+      "Food additives and flavourings",
+      "Food contact materials"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Indian authorities seized over 763 kg of adulterated tea leaves from a factory in Barabanki. The seized tea amounted to 763.75 kg, alongside 3.9 kg of colouring agents and 149.5 kg of plastic wrappers. Low-quality and discarded tea leaves were mixed with harmful chemicals to enhance their colour and flavour and marketed under counterfeit brands. One person was arrested",
+     "date": "2026-07-05",
+     "urls": [
+      "https://www.aninews.in/news/national/general-news/up-stf-seizes-over-763-kg-adulterated-tea-leaves-from-factory-in-barabanki20260705172447/"
+     ]
+    },
+    {
+     "countries": [
+      "Bulgaria"
+     ],
+     "categories": [],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Nearly 3 t of undocumented animal products were seized at the Bulgarian-Turkish border. The products were being transported without the required documentation, compromising their traceability and compliance with animal product import requirements",
+     "date": "2026-07-06",
+     "urls": [
+      "https://www.bta.bg/en/news/economy/1161701-nearly-three-tonnes-of-undocumented-animal-products-seized-at-bulgarian-turkish-"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Fish and fish products",
+      "Cereals and bakery products",
+      "Prepared dishes and snacks",
+      "Other food product / mixed"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Record tampering Product related dates, records and information Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Italian authorities destroyed approximately 1 500 kg of food in the province of Latina, including 40 kg of fish products lacking traceability documentation and 1 400 kg of flour, sugar, dough, sandwiches and bakery products at risk of contamination",
+     "date": "2026-07-07",
+     "urls": [
+      "https://www.latinaoggi.eu/news/cronaca/320079/sicurezza-alimentare-controlli-del-nas-in-provincia-di-latina-chiuse-due-attivita-e-distrutti-1-500-chili-di-alimenti.html"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Fruits and vegetables"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Other non-compliances (implicit claim violations) Unauthorised origin (country, operators, establishments…)"
+     ],
+     "description": "Indian authorities seized and destroyed 510 kg of contaminated pickles stored in 19 barrels at an unauthorised manufacturing facility in Govindapuram. The facility, which supplied several retail outlets, operated without a valid food safety licence and under unhygienic conditions. Authorities sealed the premises and collected samples for laboratory analysis",
+     "date": "2026-07-07",
+     "urls": [
+      "https://www.thehindu.com/news/cities/Tiruchirapalli/19-barrels-of-contaminated-pickles-confiscated-by-food-safety-inspection-team-in-thuraiyur/article71193509.ece"
+     ]
+    },
+    {
+     "countries": [
+      "Sri Lanka"
+     ],
+     "categories": [
+      "Other food product / mixed"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Other non-compliances (implicit claim violations) Diversion"
+     ],
+     "description": "Authorities arrested four individuals in Petiyagoda aster seizing 4 250 t of sugar deemed unfit for human consumption. The seized sugar was packed in 85 000 sacks and had an estimated commercial value of approximately EUR 2.3 million 3 Food Fraud Monthly Report",
+     "date": "2026-07-07",
+     "urls": [
+      "https://adaderana.lk/news/cmra3uhg4000b356q3h1gxc83"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Milk and milk products"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Record tampering Product attribute(s) claims Record tampering Product related dates, records and information"
+     ],
+     "description": "Authorities seized 3 800 kg of cream and suspended the licences of two dairy processing units. Inspections revealed misbranded curd, misleading claims on paneer, inadequate traceability, expired laboratory reagents and poor hygiene conditions. Samples of milk, curd and paneer were collected for laboratory analysis",
+     "date": "2026-07-08",
+     "urls": [
+      "https://www.thehindu.com/news/national/telangana/telangana-food-safety-department-seizes-3800-kg-of-cream-worth-922-lakh-suspends-license-of-two-dairy-units/article71199285.ece"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Record tampering Product related dates, records and information"
+     ],
+     "description": "Italian authorities seized approximately 400 kg of meat-based products marketed by a food business operator from the province of Naples. The products lacked mandatory traceability information, violating food traceability regulations. An administrative fine exceeding EUR 10 000 was imposed on the operator",
+     "date": "2026-07-08",
+     "urls": [
+      "https://ecoaltomolise.net/trasporta-alimenti-senza-tracciabilita-diecimila-euro-di-sanzione-e-quattro-quintali-di-carne-sotto-sequestro/"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Fish and fish products"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Other non-compliances (implicit claim violations) Unauthorised origin (country, operators, establishments…) Record tampering Product related dates, records and information"
+     ],
+     "description": "Italian authorities seized 4 t of fishery products in Bagheria. The products were stored in an unauthorised wholesale warehouse, with over 1 t lacking labels and traceability documentation and approximately 3 t affected by serious hygiene violations. The products were declared fit for human consumption and donated to charity",
+     "date": "2026-07-09",
+     "urls": [
+      "https://www.blogsicilia.it/palermo/sequestrate-quattro-tonnellate-di-pesce-a-bagheria/1278918/"
+     ]
+    },
+    {
+     "countries": [
+      "Malaysia"
+     ],
+     "categories": [],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Malaysian police conducted 14 raids across 11 locations in Sabah, targeting the smuggling, illegal storage and processing of frozen food products, including meat. Authorities arrested 21 suspects and seized frozen food products and additional assets. The confiscated food was valued at approximately EUR 2.23 million",
+     "date": "2026-07-09",
+     "urls": [
+      "https://www.thestar.com.my/news/nation/2026/07/09/over-rm10mil-in-smuggled-frozen-goods-seized-in-sabah"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Record tampering Product related dates, records and information"
+     ],
+     "description": "Italian traffic police reported the seizure of fresh beef transported without refrigeration on the A33 motorway at Castelletto Stura. The meat, intended for commercial sale in Turin, was transported in plastic bags without temperature control, adequate traceability or mandatory transport documentation, violating HACCP requirements. Veterinary authorities confirmed temperatures above legal limits and ordered its disposal. The vehicle's registration certificate was also withdrawn 4 Food Fraud Monthly Report",
+     "date": "2026-07-10",
+     "urls": [
+      "https://www.gazzettadalba.it/2026/07/carne-trasportata-senza-refrigerazione-scatta-il-sequestro/",
+      "https://laguida.it/2026/07/10/carne-bovina-trasportata-in-maniera-non-corretta-sequestrata-sulla-asti-cuneo"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Other non-compliances (implicit claim violations) Unauthorised origin (country, operators, establishments…)"
+     ],
+     "description": "The Punjab Food Authority (PFA) seized 560 kg of substandard meat in Pakistan, preventing its distribution for human consumption. The operation targeted an illegal slaughterhouse in Sargodha, where sick animals were slaughtered. A veterinary inspection declared the meat unfit for human consumption. The meat was destroyed, and criminal proceedings were initiated against the suspects",
+     "date": "2026-07-10",
+     "urls": [
+      "https://www.urdupoint.com/en/pakistan/pfa-seizes-14-maunds-substandard-meat-2217524.html",
+      "https://www.app.com.pk/punjab/pfa-seizes-14-maunds-substandard-meat/"
+     ]
+    },
+    {
+     "countries": [
+      "Malaysia"
+     ],
+     "categories": [],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Malaysian police seized at least 48.75 t of frozen pork products suspected of being imported without valid permits from a warehouse in Miri. The seizure included 30 t of cooked pork intestines, 18 t of pork loin, 750 kg of pork and additional quantities of pork belly and shoulder. One suspect was arrested and a penalty notice was issued",
+     "date": "2026-07-10",
+     "urls": [
+      "https://www.bernama.com/en/general/news.php?id=2579352"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Non-alcoholic beverages"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Record tampering Nutrition and health claims"
+     ],
+     "description": "Food safety authorities seized 10 048 cans of caffeinated beverages in Jaipur, over allegedly misleading nutritional and health claims. Three samples were collected for laboratory analysis, pending further regulatory action",
+     "date": "2026-07-14",
+     "urls": [
+      "https://timesofindia.indiatimes.com/city/jaipur/over-10000-caffeinated-drink-cans-seized-in-jaipur-over-misleading-labels/articleshow/132396451.cms"
+     ]
+    },
+    {
+     "countries": [
+      "Sri Lanka"
+     ],
+     "categories": [
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Authorities seized 5 575 bottles of illegally stored alcoholic beverages in Puthukkudiyiruppu. A man was arrested and handed over, together with the seized products, to the Excise Department for further legal proceedings",
+     "date": "2026-07-15",
+     "urls": [
+      "https://adaderana.lk/news/cmrlqqi6i000i356pazdvj94s"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Fruits and vegetables"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Food Record tampering Product related dates, records and information Record tampering Product attribute(s) claims Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Italian authorities seized over 430 kg of improperly labelled and untraceable meat and 20 kg of expired food products from a butcher's shop in Rovigo. Approximately 3 t of deteriorated fruit and vegetables, some lacking mandatory origin, quality and variety information, were disposed of in Adria. Both business owners face criminal investigations and potential fines totalling more than EUR 60 000. The fruit and vegetable shop was suspended 5 Food Fraud Monthly Report",
+     "date": "2026-07-16",
+     "urls": [
+      "https://www.nordest24.it/sequestro-carne-frutta-verdura-controlli",
+      "https://www.vivienna.it/2026/07/16/sequestrati-a-rovigo-450-kg-di-carne-scaduta-e-3-tonnellate-di-verdura-marcia/",
+      "https://www.laprovinciacr.it/news/italia-e-mondo/584247/sequestrati-a-rovigo-450-kg-di-carne-scaduta-e-3-tonnellate-di-verdura-marcia.html"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Eggs and egg products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized and destroyed 200 l of a liquid egg mixture prepared from approximately 3 000 rotten eggs",
+     "date": "2026-07-19",
+     "urls": [
+      "https://www.urdupoint.com/en/pakistan/3000-rotten-eggs-mixture-destroyed-in-rawalp-2222565.html"
+     ]
+    },
+    {
+     "countries": [
+      "Philippines"
+     ],
+     "categories": [
+      "Poultry meat and poultry meat products"
+     ],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized more than 3 t of frozen pork and chicken products transported from Davao City in a non-refrigerated fruit delivery van, without mandatory inspection certificates or shipping permits. The vehicle had bypassed checkpoints because it was registered for fruit transport. The entire shipment was destroyed",
+     "date": "2026-07-19",
+     "urls": [
+      "https://newsinfo.inquirer.net/2266029/over-3-tons-of-undocumented-meat-products-intercepted-in-koronadal-city"
+     ]
+    },
+    {
+     "countries": [
+      "Turkey"
+     ],
+     "categories": [],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Other non-compliances (implicit claim violations) Unauthorised origin (country, operators, establishments…)"
+     ],
+     "description": "A total of 4.6 t of meat was confiscated during an inspection operation from an unregistered cold storage facility in Türkiye. The meat was intended for commercial distribution and stored under unhygienic conditions, breaching cold chain requirements. Legal proceedings were initiated against the operator",
+     "date": "2026-07-21",
+     "urls": [
+      "https://en.haberler.com/4-6-tons-of-meat-were-seized-in-a-raid-on-an-2286514/"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Cereals and bakery products"
+     ],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Food officials in Punjab seized 15 t of flour involved in illegal smuggling activities as part of an operation against the unauthorised movement and distribution of food products",
+     "date": "2026-07-21",
+     "urls": [
+      "https://www.pakistantoday.com.pk/2026/07/21/punjab-food-officials-seize-15-tonnes-of-smuggled-flour"
+     ]
+    },
+    {
+     "countries": [
+      "Philippines"
+     ],
+     "categories": [
+      "Fish and fish products"
+     ],
+     "fraud_types": [
+      "illegal trade"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized 1 005 kg of illegally caught fish, comprising 900 kg of yellowtail fusilier and 105 kg of giant trevally in Occidental Mindoro. Laboratory analysis linked the fish to illegal blast fishing. Seven individuals were arrested, and a boat and a van were confiscated 6 Food Fraud Monthly Report",
+     "date": "2026-07-22",
+     "urls": [
+      "https://newsinfo.inquirer.net/2268907/over-1-ton-of-fish-from-blast-fishing-seized-in-occ-mindoro"
+     ]
+    },
+    {
+     "countries": [
+      "Philippines"
+     ],
+     "categories": [],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Authorities seized 4 t of improperly handled frozen meat at a public market in Cavite. The meat was transported in a van with its refrigeration system switched off, while other products were displayed for sale without refrigeration. Some meat had already deteriorated. The confiscated products were transferred to a disposal facility",
+     "date": "2026-07-22",
+     "urls": [
+      "https://www.gmanetwork.com/news/topstories/regions/995819/4-tons-of-mishandled-meat-seized-in-cavite/story/"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [],
+     "fraud_types": [],
+     "unparsed": [
+      "Food Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Authorities seized and destroyed approximately 700 kg of food products during inspections of several commercial establishments in Rome. The operation revealed violations of hygiene and food safety regulations, resulting in fines amounting to several thousand EUR",
+     "date": "2026-07-22",
+     "urls": [
+      "https://ilterritorio.net/fonte-nuova-controlli-straordinari-nel-weekend-sequestrati-alimenti/"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Bivalve molluscs and products thereof",
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [
+      "illegal trade"
+     ],
+     "unparsed": [],
+     "description": "Approximately 6 t of fishery products were seized in Abruzzo following the discovery of an unauthorised dispatch centre and fraudulent health identification marks. The Italian Coast Guard seized 4.7 t of clams and 1.2 t of mussels. The fraudulent scheme involved illegal fishing, falsification of health identification marks and circumvention of traceability requirements to commercialise illegally sourced shellfish. Administrative fines exceeded EUR 30 000",
+     "date": "2026-07-22",
+     "urls": [
+      "https://vastoweb.com/2026/07/abruzzo/sequestrate-circa-6-tonnellate-di-prodotti-ittici-scoperto-un-centro-di-spedizione-abusivo-e-falsi-bolli-sanitari/"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Fish and fish products",
+      "Fruits and vegetables"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Italian authorities seized approximately 1 t of frozen fish, meat and vegetables from a bar and an adjacent grocery store in Viterbo, due to inadequate hygienic and sanitary storage conditions. Fines were imposed, and proceedings to suspend both businesses were initiated",
+     "date": "2026-07-23",
+     "urls": [
+      "https://www.tusciaweb.eu/2026/07/tonnellata-cibo-sequestrato-un-giovane-evaso-controlli-straordinari-san-faustino-sacrario-viale-trent/"
+     ]
+    },
+    {
+     "countries": [
+      "Philippines"
+     ],
+     "categories": [],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized 24 t of imported frozen pork mixed with beef fat and fraudulently marketed as beef in two warehouses in Malabon and Navotas. The meat, deemed unfit for human consumption, lacked labels, expiry dates and origin information. Two suspects were arrested 7 Food Fraud Monthly Report",
+     "date": "2026-07-24",
+     "urls": [
+      "https://newsinfo.inquirer.net/2269975/nbi-seizes-24-tons-of-pork-hot-meat-passed-off-as-beef"
+     ]
+    },
+    {
+     "countries": [
+      "Costa Rica"
+     ],
+     "categories": [
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Border police seized 14 657 units of alcoholic beverages, including beer, in Puntarenas. The products, purchased in Panama, were transported without invoices and concealed behind a false wall and beneath a double floor of a trailer",
+     "date": "2026-07-26",
+     "urls": [
+      "https://crhoy.com/nacionales/decomisan-mas-de-14-000-unidades-de-licor-en-golfito/"
+     ]
+    },
+    {
+     "countries": [
+      "Greece"
+     ],
+     "categories": [],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Record tampering Product related dates, records and information Other non-compliances (implicit claim violations) Unauthorised origin (country, operators, establishments…)"
+     ],
+     "description": "Greek authorities seized 6.2 t of unsafe meat products in Attica, Greece, following the discovery of an unauthorised meat processing facility in Ilion. The products lacked mandatory labelling or bore invalid identification codes. A traceability investigation identified 20 recipient food businesses involved in their distribution",
+     "date": "2026-07-28",
+     "urls": [
+      "https://www.slobodenpecat.mk/en/62-toni-nebezbedno-meso-zapleneto-vo-atika-otkrien-nelegalen-objekt-za-prerabotka-na-meso-vo-ilion/"
+     ]
+    },
+    {
+     "countries": [
+      "China"
+     ],
+     "categories": [
+      "Prepared dishes and snacks",
+      "Cereals and bakery products",
+      "Milk and milk products"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Other non-compliances (implicit claim violations) Unauthorised origin (country, operators, establishments…)"
+     ],
+     "description": "Authorities in Hong Kong arrested 14 people and seized 600 kg of food during a crackdown on unlicensed street vendors operating illegally. The seized products included cooked food, packaged meals, bread, milk and expired food products",
+     "date": "2026-07-29",
+     "urls": [
+      "https://www.scmp.com/news/hong-kong/law-and-crime/article/3362268/authorities-arrest-14-crackdown-unlicensed-hawkers-seize-600kg-food"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Fish and fish products",
+      "Milk and milk products"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Italian authorities seized 521 kg of food from a supermarket in Calabria. The seizure included 405 kg of meat, fish and dairy products showing signs of deterioration due to inadequate refrigeration, and an additional 116 kg of meat stored in contact with waste containers. The supermarket owner was reported to judicial authorities, and the butcher’s department was temporarily closed",
+     "date": "2026-07-30",
+     "urls": [
+      "https://ildispaccio.it/calabria/catanzaro/2026/07/30/controlli-del-nas-nel-soveratese-seqeustrati-oltre-500-chili-di-alimenti-denunciato-il-titolare-di-un-supermercato/"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Herbs and spices",
+      "Food additives and flavourings",
+      "Milk and milk products",
+      "Cereals and bakery products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized 1 300 kg of fake red chilli powder in Lahore. The product contained low-quality colourings and artificial flavourings. Authorities destroyed the adulterated products, including meat, butter and flour, sealed two food businesses and registered a criminal case 8 Food Fraud Monthly Report",
+     "date": "2026-08-01",
+     "urls": [
+      "https://www.urdupoint.com/en/pakistan/two-units-sealedrs1m-fine-imposed-over-adul-2230099.html"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Milk and milk products",
+      "Fats and oils"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities destroyed over 400 kg of adulterated butter at an illegal production facility operating in a residential property in Rawalpindi. Laboratory analysis confirmed adulteration with vegetable ghee and edible oil, rendering the butter unfit for human consumption. Legal proceedings were initiated against those responsible",
+     "date": "2026-08-01",
+     "urls": [
+      "https://www.app.com.pk/domestic/pfa-destroys-over-10-maunds-of-adulterated-butter-in-gujar-khan-crackdown/"
+     ]
+    },
+    {
+     "countries": [
+      "Indonesia"
+     ],
+     "categories": [
+      "Cereals and bakery products"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Record tampering Nutrition and health claims Record tampering Product attribute(s) claims"
+     ],
+     "description": "Indonesia's Food Task Force identified 39 suspects in 38 cases of alleged rice fraud nationwide. Authorities investigated the quality, nutritional content, regulatory compliance and pricing of fortified and premium rice",
+     "date": "2026-08-03",
+     "urls": [
+      "https://en.antaranews.com/news/425163/indonesias-food-task-force-names-39-suspects-in-rice-fraud-crackdown"
+     ]
+    },
+    {
+     "countries": [
+      "Georgia"
+     ],
+     "categories": [],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Georgian authorities arrested two company directors for allegedly supplying horsemeat falsely labelled as beef to public nurseries in Marneuli and Kareli. Marneuli municipality had purchased 6 733 kg of meat from one of the companies",
+     "date": "2026-08-04",
+     "urls": [
+      "https://oc-media.org/two-arrested-for-selling-horsemeat-falsely-labeled-as-beef-to-georgian-state-run-nurseries/"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Herbs and spices",
+      "Nuts, nut products and seeds",
+      "Fats and oils"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities in Hyderabad seized 25.3 t of adulterated spices and over 89 t of raw materials during inspections of 13 establishments. Industrial dyes, synthetic colours, talcum powder and rice bran oil were allegedly used to improve the spices’ appearance, increase their weight and raise their commercial value. Three suspects were arrested and samples were collected for laboratory analysis",
+     "date": "2026-08-04",
+     "urls": [
+      "https://www.indiatoday.in/cities/hyderabad/story/hyderabad-food-adulteration-surveillance-team-25-tonnes-adulterated-spices-seizure-citywide-raids-2963669-2026-08-04",
+      "https://www.hindustantimes.com/cities/25-tonnes-of-spices-containing-chemicals-hazardous-substances-seized-in-hyd-3-held-101785840262988.html",
+      "http://www.uniindia.com/%7E/h-fast-seizes-25-tonnes-of-adulterated-spices-arrests-three-in-hyderabad-crackdown/States/news/3932032.html"
+     ]
+    },
+    {
+     "countries": [
+      "Colombia"
+     ],
+     "categories": [
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized 1 271 packages containing smuggled alcoholic beverages during an operation targeting five shops and six warehouses in a shopping centre in Bogotá. The merchandise lacked documentation proving its legal importation 9 Food Fraud Monthly Report",
+     "date": "2026-08-05",
+     "urls": [
+      "https://caracol.com.co/2026/08/05/la-dian-incauta-licor-y-tecnologia-de-contrabando-en-bogota-valian-1400-millones/"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Milk and milk products",
+      "Prepared dishes and snacks",
+      "Fruits and vegetables",
+      "Other food product / mixed"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Meat and meat products (other than poultry) Record tampering Product related dates, records and information Other non-compliances (implicit claim violations) Diversion"
+     ],
+     "description": "Authorities closed a cold storage facility in Lahore and destroyed over 25 000 kg of expired or substandard food, including 11 231 kg of meat, 209 kg of cheese, 5 900 kg of other food products, 3 632 kg of samosas, 2 421 kg of French fries and 1 616 kg of parathas. Expired products were stored alongside fresh stock without proper labelling or traceability documentation",
+     "date": "2026-08-05",
+     "urls": [
+      "https://www.app.com.pk/punjab/pfa-shuts-down-cold-store-discards-over-25000kg-expired-products/"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Milk and milk products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Food safety authorities seized and destroyed over 800 kg of suspected adulterated paneer and khowa at a sweet shop in India. Preliminary investigations revealed adulteration with starch",
+     "date": "2026-08-06",
+     "urls": [
+      "https://timesofindia.indiatimes.com/city/ranchi/over-800kg-adulterated-paneer-khowa-seized-from-ranchi-sweet-shop/articleshow/133006639.cms"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Authorities in Lucknow seized 1 370 bottles of suspected counterfeit liquor and arrested one person. Fraudulent QR codes, branded labels and bottle caps were used to disguise illegally produced liquor as genuine. The products were smuggled into Bihar for illegal sale at inflated prices",
+     "date": "2026-08-06",
+     "urls": [
+      "https://www.hindustantimes.com/cities/lucknow-news/fake-bihar-bound-liquor-seized-in-lko-interstate-counterfeit-racket-busted-101786029920375.html"
+     ]
+    },
+    {
+     "countries": [
+      "Georgia"
+     ],
+     "categories": [
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities in Georgia dismantled an illegal production operation manufacturing counterfeit whisky and other alcoholic beverages using vodka and chemical additives. The products were marketed in reused branded bottles with forged excise stamps and distributed to shops and bars. Authorities seized counterfeit alcoholic beverages, alcohol of unknown origin and fraudulent labelling materials. Seven individuals face criminal proceedings, three of whom were arrested 10 Food Fraud Monthly Report",
+     "date": "2026-08-07",
+     "urls": [
+      "https://frontnews.ge/en/news/phalsiphitsirebuli-alkoholuri-sasmelebisa-da-qalbi-aktsizuri-markebis-damzadeba-gasaghebis-phaktze-3-piri-daakaves"
+     ]
+    },
+    {
+     "countries": [
+      "Rwanda"
+     ],
+     "categories": [
+      "Alcoholic beverages",
+      "Food additives and flavourings"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Other non-compliances (implicit claim violations) Others (implicit claim violations)"
+     ],
+     "description": "Authorities in Rwanda seized 385 000 l of ethanol and 31 000 cartons of unsafe alcoholic beverages. The operation targeted two factories producing substandard alcoholic beverages and included products previously confiscated from bars and shops. Some operators allegedly attempted to conceal or illegally distribute unsafe drinks. All seized products were designated for destruction",
+     "date": "2026-08-10",
+     "urls": [
+      "https://rwandainspirer.com/kicukiro-seizes-385000-litres-of-ethanol-31000-cartons-of-unsafe-alcohol/"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Milk and milk products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Police in India dismantled a network selling milk diluted with contaminated water in counterfeit Amul and Gokul packaging. Authorities seized 470 l of milk, 13 000 counterfeit Amul milk bags and adulteration and packaging equipment. Four suspects were arrested",
+     "date": "2026-08-10",
+     "urls": [
+      "https://timesofindia.indiatimes.com/city/mumbai/mumbai-police-bust-milk-adulteration-racket-and-arrest-four/articleshow/133113339.cms"
+     ]
+    },
+    {
+     "countries": [
+      "Italy"
+     ],
+     "categories": [
+      "Crustaceans and products thereof"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Record tampering Product related dates, records and information"
+     ],
+     "description": "The Italian Coast Guard seized 1 104 kg of frozen red shrimp aboard a fishing vessel in Pozzuoli. The products lacked mandatory origin and traceability documentation and had been obtained from third parties without a lawful transshipment",
+     "date": "2026-08-12",
+     "urls": [
+      "https://www.napolivillage.com/pozzuoli-village/pozzuoli-sequestrati-oltre-1000kg-di-prodotti-ittici-illegali/"
+     ]
+    },
+    {
+     "countries": [
+      "Vietnam"
+     ],
+     "categories": [
+      "Other food product / mixed"
+     ],
+     "fraud_types": [
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Authorities intercepted a vessel carrying 20 t of suspected smuggled sugar off Vietnam's An Giang coast. The captain failed to provide documentation proving the legal origin of the sugar",
+     "date": "2026-08-12",
+     "urls": [
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/12/over-20-tonnes-of-smuggled-sugar-seized-off-vietnam039s-an-giang-coast"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Herbs and spices"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized more than 480 kg of adulterated red chilli powder from a grocery store in Punjab. Preliminary tests revealed the presence of artificial colouring. The product was intended for distribution to grocery stores and food outlets 11 Food Fraud Monthly Report",
+     "date": "2026-08-12",
+     "urls": [
+      "https://www.urdupoint.com/en/pakistan/pfa-seizes-12-maund-adulterated-red-chilli-4-2235930.html"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Fats and oils"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities destroyed 3 000 l of adulterated cooking oil and 1 000 kg of animal fat and offal at an illegal oil manufacturing facility in Lahore. The facility used animal fat, offal and bones intended for biodiesel production to manufacture cooking oil",
+     "date": "2026-08-13",
+     "urls": [
+      "https://www.urdupoint.com/en/pakistan/pfa-lodges-fir-against-oil-unit-discards-30-2236548.html"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Milk and milk products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "More than 53 000 l of adulterated milk were discarded in Pakistan following food safety enforcement activities targeting milk adulteration",
+     "date": "2026-08-18",
+     "urls": [
+      "https://www.urdupoint.com/en/pakistan/over-53000-litres-of-adulterated-milk-discar-2238825.html"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Milk and milk products",
+      "Fats and oils",
+      "Food additives and flavourings",
+      "Other food product / mixed"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities in Hyderabad, seized 36 t of adulterated ghee fraudulently marketed as 100% pure ghee, misleading consumers about its authenticity and composition. The total seizure included raw materials: specifically, 25.5 t of adulterated ghee, 8.7 t of milk cream, 1,200 l of palm oil, 600 l of vanaspati, 30 kg of starch and six bottles of artificial flavourings",
+     "date": "2026-08-18",
+     "urls": [
+      "https://www.thehindu.com/news/cities/Hyderabad/36-tonnes-of-adulterated-ghee-seized-in-hyderabad-sold-as-100-pure-ghee-says-cp-sajjanar/article71359585.ece"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Milk and milk products",
+      "Fats and oils"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Food safety authorities raided a dairy production facility and destroyed 500 kg of adulterated paneer. Officials seized 2 000 l of milk, refined soybean oil and chemicals used in paneer production. Nine samples were collected for laboratory analysis. The operation targeted fraudulent dairy production 12 Food Fraud Monthly Report",
+     "date": "2026-08-18",
+     "urls": [
+      "https://www.indiatoday.in/india/uttar-pradesh/story/mathura-adulterated-paneer-raid-500-kg-destroyed-authorities-seize-chemicals-2000-litres-of-milk-2973885-2026-08-18"
+     ]
+    },
+    {
+     "countries": [
+      "Colombia"
+     ],
+     "categories": [
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized more than 3 300 bottles of illegally rebottled beer and over 250 units of adulterated alcoholic beverages at a clandestine facility in Cundinamarca. Empty bottles, counterfeit caps and seals, and repackaging equipment were also seized. Two individuals were arrested",
+     "date": "2026-08-19",
+     "urls": [
+      "https://www.infobae.com/colombia/2026/08/19/decomisaron-mas-de-3300-cervezas-reenvasadas-y-listas-para-la-venta-y-capturaron-a-los-implicados-en-un-inmueble-de-soacha-cundinamarca/",
+      "https://caracol.com.co/2026/08/19/alerta-sobre-adulteracion-de-cerveza-en-cundinamarca-hallaron-mas-de-3-mil-unidades-reenvasadas/"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Fruits and vegetables"
+     ],
+     "fraud_types": [
+      "product tampering"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized over 10 000 kg of bananas allegedly ripened using chemicals during simultaneous raids at eight establishments in India. Chemical samples were sent for laboratory analysis. Legal proceedings were initiated against eight business owners, and three criminal cases were registered for food adulteration",
+     "date": "2026-08-20",
+     "urls": [
+      "https://www.thehindu.com/news/cities/Mangalore/over-10000-kg-of-chemically-ripened-bananas-seized-in-udupi/article71369549.ece"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Herbs and spices"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized over 11 t of adulterated and expired spices from two processing units in Hyderabad, following inspections that uncovered irregularities involving the quality and expiry dates of spice products",
+     "date": "2026-08-20",
+     "urls": [
+      "https://www.thehindu.com/news/national/telangana/over-11-tonnes-of-adulterated-and-expired-spices-seized-from-two-units-in-hyderabad/article71369528.ece"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Milk and milk products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized 7.1 t of suspected adulterated paneer in India",
+     "date": "2026-08-20",
+     "urls": [
+      "http://www.uniindia.com/%7E/odisha-71-quintals-of-adulterated-paneer-66-kg-stale-food-seized-in-twin-cities-of-cuttack-bhubaneswar/States/news/3949152.html",
+      "https://www.indiatoday.in/cities/other-cities/story/odisha-cuttack-suspected-adulterated-paneer-cuttack-70-quintals-seized-before-festive-season-2975894-2026-08-20"
+     ]
+    },
+    {
+     "countries": [
+      "Colombia"
+     ],
+     "categories": [
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Police dismantled an illegal factory producing counterfeit and adulterated alcoholic beverages in Colombia. Authorities seized 318 bottles of aguardiente (0.375 and 0.75 l each), 10.5 l of whisky, three 20 l containers holding bulk liquor, and industrial chemicals allegedly used for adulteration. One suspect was arrested 13 Food Fraud Monthly Report",
+     "date": "2026-08-21",
+     "urls": [
+      "https://www.elpais.com.co/judicial/policia-desmantela-fabrica-clandestina-de-licor-adulterado-en-la-ciudad-de-popayan-2115.html"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Milk and milk products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration",
+      "smuggling"
+     ],
+     "unparsed": [],
+     "description": "Authorities in Ahmedabad seized 408 kg of banned analogue paneer falsely labelled as low-fat paneer. The products originated from manufacturing units in Jodhpur and Pali, Rajasthan, and were illegally distributed in Gujarat",
+     "date": "2026-08-22",
+     "urls": [
+      "https://timesofindia.indiatimes.com/city/ahmedabad/fake-paneer-real-racket-amc-foils-pre-dawn-smuggling-bid-in-ahmedabad/articleshow/133412714.cms"
+     ]
+    },
+    {
+     "countries": [
+      "India"
+     ],
+     "categories": [
+      "Milk and milk products",
+      "Fats and oils"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized 7 150 l of adulterated milk in Gujarat. The operation targeted six traders and nearby dairies in Haripar village, also recovering 120 kg of hydrogenated vegetable fat (vanaspati ghee) and 15 kg of milk powder allegedly used to produce synthetic milk",
+     "date": "2026-08-24",
+     "urls": [
+      "https://timesofindia.indiatimes.com/city/rajkot/7150-litres-of-adulterated-milk-seized-in-jamnagars-kalavad/articleshow/133445612.cms"
+     ]
+    },
+    {
+     "countries": [
+      "Pakistan"
+     ],
+     "categories": [
+      "Cereals and bakery products"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities in Abbottabad seized more thand 6 000 kg of adulterated gram flour during an operation against food adulteration",
+     "date": "2026-08-25",
+     "urls": [
+      "https://www.urdupoint.com/en/pakistan/6000kg-adulterated-gram-flour-seized-in-abbo-2241728.html"
+     ]
+    },
+    {
+     "countries": [
+      "Oman"
+     ],
+     "categories": [
+      "Fish and fish products"
+     ],
+     "fraud_types": [],
+     "unparsed": [
+      "Record tampering Product related dates, records and information"
+     ],
+     "description": "Over 2.7 t of expired fish seized in Oman. Inspectors discovered that production and expiry dates had been deliberately manipulated, violating consumer protection and food marketing regulations",
+     "date": "2026-08-30",
+     "urls": [
+      "https://www.omanobserver.om/article/1195302/oman/governorates/over-27-tonnes-of-expired-fish-seized-in-dhofar"
+     ]
+    },
+    {
+     "countries": [
+      "Colombia"
+     ],
+     "categories": [
+      "Alcoholic beverages"
+     ],
+     "fraud_types": [
+      "product tampering",
+      "adulteration"
+     ],
+     "unparsed": [],
+     "description": "Authorities seized 8 520 units of adulterated alcoholic beverages and over 12 000 counterfeit items, including tax stamps, caps and seals, during 11 raids at two shopping centres in Bogotá 14 Food Fraud Monthly Report",
+     "date": "2026-08-31",
+     "urls": [
+      "https://caracol.com.co/2026/08/31/incautan-8520-unidades-de-licor-adulterado-tras-11-allanamientos-en-bogota/"
      ]
     }
    ],

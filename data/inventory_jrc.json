@@ -1,10 +1,10 @@
 {
   "summary": {
-    "reports": 24,
-    "with_pdf": 24,
+    "reports": 25,
+    "with_pdf": 25,
     "first_month": "2024-01",
-    "latest_month": "2026-06",
-    "generated_at": "2026-12-07T20:27:50.367512"
+    "latest_month": "2026-08",
+    "generated_at": "2026-12-15T03:05:28.001268"
   },
   "reports": [
     {
@@ -276,6 +276,18 @@
       "pdf_url": "https://knowledge-for-policy.ec.europa.eu/sites/default/files/202605_0.pdf",
       "pdf_fr_url": "https://knowledge-for-policy.ec.europa.eu/sites/default/files/202605_FR.pdf",
       "discovered_at": "2026-10-14T21:49:07.446595"
+    },
+    {
+      "id": "july-august-2026",
+      "year": 2026,
+      "months": [
+        "2026-07",
+        "2026-08"
+      ],
+      "publication_url": "https://knowledge-for-policy.ec.europa.eu/publication/food-fraud-summary-july-august-2026",
+      "pdf_url": "https://knowledge-for-policy.ec.europa.eu/sites/default/files/202607_EN_1.pdf",
+      "pdf_fr_url": "https://knowledge-for-policy.ec.europa.eu/sites/default/files/202607_FR.pdf",
+      "discovered_at": "2026-12-15T03:05:27.701171"
     }
   ]
 }
