@@ -1,8 +1,8 @@
 """
 Freshness check — is the latest expected IFS / FFN report in the inventory?
 
-IFS publishes the report of month M between the ~20th and ~27th of M+1;
-FFN publishes month M during M+1. A month is "expected" once the 28th of
+IFS publishes the report of month M from the ~15th of M+1;
+FFN publishes month M during M+1. A month is "expected" once the 20th of
 M+1 has passed.
 
 Usage:
@@ -19,9 +19,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def expected_month(today: date) -> str:
-    """Latest month M whose 28th of M+1 is <= today."""
+    """Latest month M whose 20th of M+1 is <= today."""
     y, m = today.year, today.month  # candidate M+1
-    if today.day < 28:
+    if today.day < 20:
         m -= 1
         if m == 0:
             y, m = y - 1, 12
