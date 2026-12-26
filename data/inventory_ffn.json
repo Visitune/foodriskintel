@@ -1,7 +1,7 @@
 {
   "summary": {
-    "total_candidates": 34,
-    "accessible": 34,
+    "total_candidates": 35,
+    "accessible": 35,
     "not_found": 0,
     "years_covered": [
       2024,
@@ -42,7 +42,8 @@
       "2026-07",
       "2026-08",
       "2026-09",
-      "2026-10"
+      "2026-10",
+      "2026-11"
     ],
     "months_in_cross_window": [
       "2024-06",
@@ -73,9 +74,10 @@
       "2026-07",
       "2026-08",
       "2026-09",
-      "2026-10"
+      "2026-10",
+      "2026-11"
     ],
-    "generated_at": "2026-12-15T03:05:26.775645",
+    "generated_at": "2026-12-26T13:08:12.827184",
     "source_page": "https://food.ec.europa.eu/food-safety/acn/ffn-monthly_en"
   },
   "reports": [
@@ -93,7 +95,7 @@
       "content_type": "application/pdf",
       "in_cross_window": false,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775655"
+      "discovered_at": "2026-12-26T13:08:12.827226"
     },
     {
       "year": 2024,
@@ -109,7 +111,7 @@
       "content_type": "application/pdf",
       "in_cross_window": false,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775657"
+      "discovered_at": "2026-12-26T13:08:12.827238"
     },
     {
       "year": 2024,
@@ -125,7 +127,7 @@
       "content_type": "application/pdf",
       "in_cross_window": false,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775658"
+      "discovered_at": "2026-12-26T13:08:12.827246"
     },
     {
       "year": 2024,
@@ -141,7 +143,7 @@
       "content_type": "application/pdf",
       "in_cross_window": false,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775659"
+      "discovered_at": "2026-12-26T13:08:12.827253"
     },
     {
       "year": 2024,
@@ -157,7 +159,7 @@
       "content_type": "application/pdf",
       "in_cross_window": false,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775660"
+      "discovered_at": "2026-12-26T13:08:12.827260"
     },
     {
       "year": 2024,
@@ -173,7 +175,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775662"
+      "discovered_at": "2026-12-26T13:08:12.827267"
     },
     {
       "year": 2024,
@@ -189,7 +191,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775666"
+      "discovered_at": "2026-12-26T13:08:12.827273"
     },
     {
       "year": 2024,
@@ -205,7 +207,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775667"
+      "discovered_at": "2026-12-26T13:08:12.827279"
     },
     {
       "year": 2024,
@@ -221,7 +223,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775668"
+      "discovered_at": "2026-12-26T13:08:12.827286"
     },
     {
       "year": 2024,
@@ -237,7 +239,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775669"
+      "discovered_at": "2026-12-26T13:08:12.827292"
     },
     {
       "year": 2024,
@@ -253,7 +255,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775670"
+      "discovered_at": "2026-12-26T13:08:12.827298"
     },
     {
       "year": 2024,
@@ -269,7 +271,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775671"
+      "discovered_at": "2026-12-26T13:08:12.827305"
     },
     {
       "year": 2025,
@@ -285,7 +287,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775671"
+      "discovered_at": "2026-12-26T13:08:12.827311"
     },
     {
       "year": 2025,
@@ -301,7 +303,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775672"
+      "discovered_at": "2026-12-26T13:08:12.827317"
     },
     {
       "year": 2025,
@@ -317,7 +319,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775673"
+      "discovered_at": "2026-12-26T13:08:12.827322"
     },
     {
       "year": 2025,
@@ -333,7 +335,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775674"
+      "discovered_at": "2026-12-26T13:08:12.827329"
     },
     {
       "year": 2025,
@@ -349,7 +351,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775677"
+      "discovered_at": "2026-12-26T13:08:12.827335"
     },
     {
       "year": 2025,
@@ -365,7 +367,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775678"
+      "discovered_at": "2026-12-26T13:08:12.827342"
     },
     {
       "year": 2025,
@@ -381,7 +383,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775679"
+      "discovered_at": "2026-12-26T13:08:12.827347"
     },
     {
       "year": 2025,
@@ -397,7 +399,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775680"
+      "discovered_at": "2026-12-26T13:08:12.827353"
     },
     {
       "year": 2025,
@@ -413,7 +415,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775681"
+      "discovered_at": "2026-12-26T13:08:12.827358"
     },
     {
       "year": 2025,
@@ -429,7 +431,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775682"
+      "discovered_at": "2026-12-26T13:08:12.827364"
     },
     {
       "year": 2025,
@@ -445,7 +447,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775683"
+      "discovered_at": "2026-12-26T13:08:12.827370"
     },
     {
       "year": 2025,
@@ -461,7 +463,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775684"
+      "discovered_at": "2026-12-26T13:08:12.827377"
     },
     {
       "year": 2026,
@@ -477,7 +479,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775684"
+      "discovered_at": "2026-12-26T13:08:12.827383"
     },
     {
       "year": 2026,
@@ -493,7 +495,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775685"
+      "discovered_at": "2026-12-26T13:08:12.827390"
     },
     {
       "year": 2026,
@@ -509,7 +511,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775687"
+      "discovered_at": "2026-12-26T13:08:12.827397"
     },
     {
       "year": 2026,
@@ -525,7 +527,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775688"
+      "discovered_at": "2026-12-26T13:08:12.827403"
     },
     {
       "year": 2026,
@@ -541,7 +543,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775689"
+      "discovered_at": "2026-12-26T13:08:12.827409"
     },
     {
       "year": 2026,
@@ -557,7 +559,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775689"
+      "discovered_at": "2026-12-26T13:08:12.827416"
     },
     {
       "year": 2026,
@@ -573,7 +575,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775690"
+      "discovered_at": "2026-12-26T13:08:12.827421"
     },
     {
       "year": 2026,
@@ -589,7 +591,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775690"
+      "discovered_at": "2026-12-26T13:08:12.827427"
     },
     {
       "year": 2026,
@@ -605,7 +607,7 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775691"
+      "discovered_at": "2026-12-26T13:08:12.827433"
     },
     {
       "year": 2026,
@@ -621,7 +623,23 @@
       "content_type": "application/pdf",
       "in_cross_window": true,
       "status": "verified",
-      "discovered_at": "2026-12-15T03:05:26.775693"
+      "discovered_at": "2026-12-26T13:08:12.827439"
+    },
+    {
+      "year": 2026,
+      "month": "November",
+      "month_num": 11,
+      "filename": "ff_ffn_monthly-report_202611.pdf",
+      "uuid": "c20d5b31-5d21-4b51-ab39-86fc1eaae1d7",
+      "url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en?filename=ff_ffn_monthly-report_202611.pdf",
+      "clean_url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en",
+      "final_url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en?filename=ff_ffn_monthly-report_202611.pdf",
+      "variant": "official_ffn",
+      "content_length_bytes": 0,
+      "content_type": "application/pdf",
+      "in_cross_window": true,
+      "status": "verified",
+      "discovered_at": "2026-12-26T13:08:12.827446"
     }
   ],
   "all_links": [
@@ -637,7 +655,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:25.051065",
+      "checked_at": "2026-12-26T13:07:15.892481",
       "final_url": "https://food.ec.europa.eu/document/download/70e6460b-0a7c-4200-9757-77839407d903_en?filename=ff_ffn_monthly-report_202401.pdf",
       "in_cross_window": false,
       "variant": "official_ffn"
@@ -654,7 +672,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:26.828396",
+      "checked_at": "2026-12-26T13:07:17.500534",
       "final_url": "https://food.ec.europa.eu/document/download/3b295c17-3760-44a7-97f8-aa53ea5dab7f_en?filename=ff_ffn_monthly-report_202402.pdf",
       "in_cross_window": false,
       "variant": "official_ffn"
@@ -671,7 +689,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:28.610617",
+      "checked_at": "2026-12-26T13:07:19.099791",
       "final_url": "https://food.ec.europa.eu/document/download/0065adf6-9a58-452a-beec-09aaa95d9e8a_en?filename=ff_ffn_monthly-report_202403.pdf",
       "in_cross_window": false,
       "variant": "official_ffn"
@@ -688,7 +706,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:30.401335",
+      "checked_at": "2026-12-26T13:07:20.704013",
       "final_url": "https://food.ec.europa.eu/document/download/d47cf966-5886-4e25-bc65-3f989fba2b60_en?filename=ff_ffn_monthly-report_202404.pdf",
       "in_cross_window": false,
       "variant": "official_ffn"
@@ -705,7 +723,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:32.475706",
+      "checked_at": "2026-12-26T13:07:22.430485",
       "final_url": "https://food.ec.europa.eu/document/download/1e5bac5c-e9d1-438a-9e85-35ad711d0164_en?filename=ff_ffn_monthly-report_202405.pdf",
       "in_cross_window": false,
       "variant": "official_ffn"
@@ -722,7 +740,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:34.257658",
+      "checked_at": "2026-12-26T13:07:24.033217",
       "final_url": "https://food.ec.europa.eu/document/download/1572521d-f24e-46da-9ca0-4d656c9070e8_en?filename=ff_ffn_monthly-report_202406.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -739,7 +757,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:36.012433",
+      "checked_at": "2026-12-26T13:07:25.632759",
       "final_url": "https://food.ec.europa.eu/document/download/a0fa0333-12db-448f-b365-66ebc8fc7daa_en?filename=ff_ffn_monthly-report_202407.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -756,7 +774,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:37.791363",
+      "checked_at": "2026-12-26T13:07:27.230160",
       "final_url": "https://food.ec.europa.eu/document/download/6b5b3c4a-6f4f-481c-94ac-d028f46793a5_en?filename=ff_ffn_monthly-report_202408.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -773,7 +791,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:39.592292",
+      "checked_at": "2026-12-26T13:07:28.831721",
       "final_url": "https://food.ec.europa.eu/document/download/f3cdd149-9f5e-4490-8e75-ac3e98a9ffa7_en?filename=ff_ffn_monthly-report_202409.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -790,7 +808,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:41.352217",
+      "checked_at": "2026-12-26T13:07:30.620223",
       "final_url": "https://food.ec.europa.eu/document/download/e29455d7-6d59-4560-bdc7-c9513fc1cbb7_en?filename=ff_ffn_monthly-report_202410.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -807,7 +825,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:43.134467",
+      "checked_at": "2026-12-26T13:07:32.212900",
       "final_url": "https://food.ec.europa.eu/document/download/c015876a-6467-40d4-9967-e46a75507758_en?filename=ff_ffn_monthly-report_202411.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -824,7 +842,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:44.915721",
+      "checked_at": "2026-12-26T13:07:33.895661",
       "final_url": "https://food.ec.europa.eu/document/download/81d0f36d-35ad-4c0c-acd6-b887b8df5565_en?filename=ff_ffn_monthly-report_202412.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -841,7 +859,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:46.703879",
+      "checked_at": "2026-12-26T13:07:35.508412",
       "final_url": "https://food.ec.europa.eu/document/download/3e4c8ebf-258a-4952-bcc2-7fd7f21f8d42_en?filename=ff_ffn_monthly-report_202501.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -858,7 +876,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:48.478886",
+      "checked_at": "2026-12-26T13:07:37.111079",
       "final_url": "https://food.ec.europa.eu/document/download/d5cfa85c-7d25-4408-99c5-86bea1d3d1e3_en?filename=ff_ffn_monthly-report_202502.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -875,7 +893,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:50.272947",
+      "checked_at": "2026-12-26T13:07:38.810123",
       "final_url": "https://food.ec.europa.eu/document/download/c5153710-6c3e-4f81-8dc5-2587d81d8bc8_en?filename=ff_ffn_monthly-report_202503.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -892,7 +910,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:52.038410",
+      "checked_at": "2026-12-26T13:07:40.419799",
       "final_url": "https://food.ec.europa.eu/document/download/ca3f5482-e1e6-4d26-9d97-87f9a5a3b363_en?filename=ff_ffn_monthly-report_202504.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -909,7 +927,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:53.793675",
+      "checked_at": "2026-12-26T13:07:42.087998",
       "final_url": "https://food.ec.europa.eu/document/download/8433119d-ea2e-48b4-9491-ebd22217751b_en?filename=ff_ffn_monthly-report_202505.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -926,7 +944,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:55.609283",
+      "checked_at": "2026-12-26T13:07:43.679883",
       "final_url": "https://food.ec.europa.eu/document/download/966e1030-05d0-4398-9aa3-48b8282e4107_en?filename=ff_ffn_monthly-report_202506.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -943,7 +961,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:57.357730",
+      "checked_at": "2026-12-26T13:07:45.272364",
       "final_url": "https://food.ec.europa.eu/document/download/75126209-3845-4fc1-8fdb-1b4f5818e6ce_en?filename=ff_ffn_monthly-report_202507.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -960,7 +978,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:04:59.154989",
+      "checked_at": "2026-12-26T13:07:47.001903",
       "final_url": "https://food.ec.europa.eu/document/download/bf32a6b1-fa06-415c-a750-97d4468902ba_en?filename=ff_ffn_monthly-report_202508.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -977,7 +995,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:00.943111",
+      "checked_at": "2026-12-26T13:07:48.616747",
       "final_url": "https://food.ec.europa.eu/document/download/c5a1d061-cb82-4f6e-ae3f-2170dd5abb35_en?filename=ff_ffn_monthly-report_202509.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -994,7 +1012,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:02.720004",
+      "checked_at": "2026-12-26T13:07:50.214627",
       "final_url": "https://food.ec.europa.eu/document/download/69a5d774-c044-42e5-9649-933ab13be143_en?filename=ff_ffn_monthly-report_202510.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1011,7 +1029,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:04.495540",
+      "checked_at": "2026-12-26T13:07:51.812526",
       "final_url": "https://food.ec.europa.eu/document/download/c243e24b-ef17-4e7a-92ad-c44744a4c6e1_en?filename=ff_ffn_monthly-report_202511.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1028,7 +1046,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:06.275839",
+      "checked_at": "2026-12-26T13:07:53.429185",
       "final_url": "https://food.ec.europa.eu/document/download/ddf861ad-16da-42c7-b378-2af73c11899d_en?filename=ff_ffn_monthly-report_202512.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1045,7 +1063,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:08.329588",
+      "checked_at": "2026-12-26T13:07:55.092821",
       "final_url": "https://food.ec.europa.eu/document/download/8df50c8a-4d51-4107-a594-4f37bb08feae_en?filename=ff_ffn_monthly-report_202601.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1062,7 +1080,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:10.426397",
+      "checked_at": "2026-12-26T13:07:56.709424",
       "final_url": "https://food.ec.europa.eu/document/download/fc02d6f4-2ae6-495c-bb7d-06ef6e0cbd2f_en?filename=ff_ffn_monthly-report_202602.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1079,7 +1097,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:12.224034",
+      "checked_at": "2026-12-26T13:07:58.471039",
       "final_url": "https://food.ec.europa.eu/document/download/39c8523f-e57b-4f39-a33e-0711d21886a2_en?filename=ff_ffn_monthly-report_202603.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1096,7 +1114,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:13.985039",
+      "checked_at": "2026-12-26T13:08:00.161022",
       "final_url": "https://food.ec.europa.eu/document/download/3f01d034-4f91-46ff-bdc1-4d2428d6f46b_en?filename=ff_ffn_monthly-report_202604.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1113,7 +1131,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:16.037281",
+      "checked_at": "2026-12-26T13:08:01.692473",
       "final_url": "https://food.ec.europa.eu/document/download/b2392656-4797-4ce0-a000-cc5dd1c16f83_en?filename=ff_ffn_monthly-report_202605.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1130,7 +1148,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:17.824111",
+      "checked_at": "2026-12-26T13:08:03.359155",
       "final_url": "https://food.ec.europa.eu/document/download/38a6addd-e2de-4c4a-ab8e-d1aa52245247_en?filename=ff_ffn_monthly-report_202606.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1147,7 +1165,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:19.583600",
+      "checked_at": "2026-12-26T13:08:04.909778",
       "final_url": "https://food.ec.europa.eu/document/download/68fa7bc0-ea86-4c4b-9bf9-972bc7d9bb32_en?filename=ff_ffn_monthly-report_202607.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1164,7 +1182,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:21.344688",
+      "checked_at": "2026-12-26T13:08:06.530132",
       "final_url": "https://food.ec.europa.eu/document/download/8aabb837-85fa-412e-a4aa-acbcf475e6bc_en?filename=ff_ffn_monthly-report_202608.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1181,7 +1199,7 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:23.155876",
+      "checked_at": "2026-12-26T13:08:08.124642",
       "final_url": "https://food.ec.europa.eu/document/download/12810acc-99a7-4cb1-b63b-6ba75d01fb52_en?filename=ff_ffn_monthly-report_202609.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
@@ -1198,8 +1216,25 @@
       "content_type": "application/pdf",
       "content_length_bytes": 0,
       "accessible": true,
-      "checked_at": "2026-12-15T03:05:25.275512",
+      "checked_at": "2026-12-26T13:08:09.730556",
       "final_url": "https://food.ec.europa.eu/document/download/dd470b45-3ac7-40b5-8d41-1ab5c37342c4_en?filename=ff_ffn_monthly-report_202610.pdf",
+      "in_cross_window": true,
+      "variant": "official_ffn"
+    },
+    {
+      "year": 2026,
+      "month_num": 11,
+      "month": "November",
+      "uuid": "c20d5b31-5d21-4b51-ab39-86fc1eaae1d7",
+      "url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en?filename=ff_ffn_monthly-report_202611.pdf",
+      "clean_url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en",
+      "filename": "ff_ffn_monthly-report_202611.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "content_length_bytes": 0,
+      "accessible": true,
+      "checked_at": "2026-12-26T13:08:11.324659",
+      "final_url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en?filename=ff_ffn_monthly-report_202611.pdf",
       "in_cross_window": true,
       "variant": "official_ffn"
     }

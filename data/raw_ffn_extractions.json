@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T03:09:29.112608",
-  "total_reports": 33,
+  "generated_at": "2026-12-26T13:15:28.358334",
+  "total_reports": 35,
   "extractions": [
     {
       "file": "ff_ffn_monthly-report_202401.pdf",
@@ -58119,6 +58119,2842 @@
       "filename": "ff_ffn_monthly-report_202609.pdf",
       "uuid": "12810acc-99a7-4cb1-b63b-6ba75d01fb52",
       "source_url": "https://food.ec.europa.eu/document/download/12810acc-99a7-4cb1-b63b-6ba75d01fb52_en?filename=ff_ffn_monthly-report_202609.pdf",
+      "in_cross_window": true
+    },
+    {
+      "file": "ff_ffn_monthly-report_202610.pdf",
+      "figures": {
+        "by_product_category": {
+          "Cephalopods and products thereof": 1,
+          "Food additives and flavourings": 1,
+          "Bivalve molluscs and products thereof": 1,
+          "Alcoholic beverages": 1,
+          "Feed materials": 1,
+          "Eggs and egg products": 1,
+          "Feed additives": 2,
+          "Nuts, nut products and seeds": 3,
+          "Crustaceans and products thereof": 3,
+          "Soups, broths, sauces and condiments": 3,
+          "Fats and oils": 3,
+          "Milk and milk products": 3,
+          "Honey and royal jelly": 5,
+          "Cocoa and cocoa preparations, coffee and tea": 7,
+          "Cereals and bakery products": 7,
+          "Prepared dishes and snacks": 8,
+          "Herbs and spices": 9,
+          "Fish and fish products": 9,
+          "Confectionery": 9,
+          "Poultry meat and poultry meat products": 10,
+          "Meat and meat products (other than poultry)": 12,
+          "Other food product / mixed": 16,
+          "Fruits and vegetables": 22,
+          "Dietetic foods, food supplements and fortified foods": 33
+        },
+        "by_fraud_category": {
+          "Record tampering": 22,
+          "Product tampering": 48,
+          "Other non-compliances (implicit claim violations)": 100
+        },
+        "by_detection_source": {
+          "Whistleblower information": 1,
+          "Food poisoning": 1,
+          "Consumer complaint": 13,
+          "Monitoring of media": 14,
+          "Company's own check": 16,
+          "Border control": 29,
+          "Market control": 96
+        }
+      },
+      "cases": [
+        {
+          "classification": "Additives not compliant with EU MLsi",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "shrimps (Penaeus vannamei) (cooked, chilled)",
+          "issue": "sulphur dioxide (E 220) (249 mg/kg)*",
+          "origin": "Spain",
+          "notified_by": "Portugal"
+        },
+        {
+          "classification": "Additives not compliant with EU MLsi",
+          "product_category": "Fruits and vegetables",
+          "commodity": "apricots (dried)",
+          "issue": "sulphur dioxide (E 220) (2620 mg/kg)*",
+          "origin": "Türkiye",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Additives not compliant with EU MLsi",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "beef",
+          "issue": "nitrites (E 249 - E 250) (33.9 - 41.7 mg/kg)",
+          "origin": "Italy",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Fats and oils",
+          "commodity": "olive oil (PDO",
+          "issue": "other vegetable oils",
+          "origin": "Greece",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey",
+          "issue": "foreign alpha-amylases (Aspergillus oryzae)",
+          "origin": "Slovakia",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey",
+          "issue": "foreign amylases (Aspergillus oryzae, Bacillus",
+          "origin": "Belgium",
+          "notified_by": "Luxembourg"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey (organic)",
+          "issue": "foreign alpha-amylases (Aspergillus oryzae)",
+          "origin": "Germany",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Fish and fish products",
+          "commodity": "Atlantic cod",
+          "issue": "water addition (W/P ratio: 5.79)",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "broccoli (frozen)",
+          "issue": "water content (glaze: 13.61%)",
+          "origin": "Spain",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "Meat and meat",
+          "issue": "beef (canned) misdeclared saturated fat (9.3 g/100 g instead of 7.2 g/100 g)",
+          "origin": "Brazil",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "chicken meat (chilled)",
+          "issue": "water addition (W/P ratio: 3.73)",
+          "origin": "Poland",
+          "notified_by": "Latvia"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "sausages (poultry)",
+          "issue": "misdeclared meat content (76.5% instead of",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Adulteration (species substitution)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "potatoes",
+          "issue": "different cultivar than declared (\"Gwenne\" instead of \"Charlotte\")",
+          "origin": "France",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Adulteration (species substitution)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "Meat and meat",
+          "issue": "beef pork DNA (50 - 100%)",
+          "origin": "Latvia",
+          "notified_by": "Finland"
+        },
+        {
+          "classification": "Adulteration (species substitution)",
+          "product_category": "Milk and milk products",
+          "commodity": "goat cheese",
+          "issue": "sheep DNA",
+          "origin": "Spain",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Alcoholic beverages",
+          "commodity": "alcoholic beverages",
+          "issue": "propylene glycol (E 1520)",
+          "origin": "Germany",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Alcoholic beverages",
+          "commodity": "Bivalve molluscs and",
+          "issue": "mussels (cooked, irradiation*",
+          "origin": "Chile",
+          "notified_by": "Bulgaria"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Alcoholic beverages",
+          "commodity": "Cephalopods and products thereof",
+          "issue": "squid (dried) irradiation (0.11 kTL)*",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Alcoholic beverages",
+          "commodity": "Cereals and bakery",
+          "issue": "flour chlorine bleached*",
+          "origin": "Netherlands",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "amaranth (E 123), tartrazine (E 102), sunset",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "capsaicin",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "sucralose (E 955)",
+          "origin": "China",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fats and oils",
+          "commodity": "dressing (salad)",
+          "issue": "chlorophyll (E 140)",
+          "origin": "Cyprus",
+          "notified_by": "Greece"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fats and oils",
+          "commodity": "palm oil",
+          "issue": "sudan 4 (>3000 µg/kg)*",
+          "origin": "Guinea",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fish and fish products",
+          "commodity": "pangasius fillets (Pangasianodon hypophthalmus) (frozen)",
+          "issue": "irradiation (>5 µg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fish and fish products",
+          "commodity": "pangasius fillets",
+          "issue": "irradiation (>5 µg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fish and fish products",
+          "commodity": "pangasius fillets (Pangasianodon hypophthalmus) (frozen)",
+          "issue": "irradiation (>5 µg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fish and fish products",
+          "commodity": "pangasius fillets",
+          "issue": "irradiation (>5 µg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "kiwis",
+          "issue": "ethylene oxide (0.01 mg/kg)",
+          "origin": "New Zealand",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "mango pickle",
+          "issue": "2-chloroethanol (sum of 2-CE and EO",
+          "origin": "India",
+          "notified_by": "Malta"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Herbs and spices",
+          "commodity": "Bacopa extract (Bacopa monnieri)",
+          "issue": "ethylene oxide (0.52 mg/kg)*",
+          "origin": "India",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Herbs and spices",
+          "commodity": "sumac",
+          "issue": "azorubine (E 122)*",
+          "origin": "Lebanon",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Herbs and spices",
+          "commodity": "sumac (ground)",
+          "issue": "sudan 1 (534.5 µg/kg), sudan 4 (114.2 µg/kg)*",
+          "origin": "Türkiye",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Herbs and spices",
+          "commodity": "Meat and meat",
+          "issue": "meat preparation guar gum (E 412), sodium nitrate (E 250)",
+          "origin": "Czechia",
+          "notified_by": "Slovakia"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Other food product / mixed",
+          "commodity": "chili mango (dried)",
+          "issue": "tartrazine (E 102) (180 mg/kg) (undeclared)",
+          "origin": "Vietnam",
+          "notified_by": "Finland"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "chicken meat",
+          "issue": "frozen close to expiry date with extension of",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "kebab meat (chicken)",
+          "issue": "monosodium glutamate (E 621), cellulose (E 460)",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "snacks",
+          "issue": "cyclamid acid (E 952)",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "snacks",
+          "issue": "silicon dioxide (E 551)",
+          "origin": "South Korea",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "snacks",
+          "issue": "sunset yellow FCF (E 110)*",
+          "origin": "United States",
+          "notified_by": "Ireland"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "snacks",
+          "issue": "titanium dioxide (E 171)",
+          "origin": "Hungary",
+          "notified_by": "Slovakia"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "potatoes (cooked,",
+          "issue": "sulphur dioxide (E 220) (78 mg/kg)*",
+          "origin": "Austria",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "raisins",
+          "issue": "sulphites (E 220 - E 228) (42 mg/kg)*",
+          "origin": "Türkiye",
+          "notified_by": "France"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "vegetables",
+          "issue": "sulphur dioxide (E 220) (10 mg/kg)*",
+          "origin": "Italy",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Other food product / mixed",
+          "commodity": "jam",
+          "issue": "sorbitol (2.63 g/kg), low content of raspberries (25.5 g/100 g instead of 45 g/100g )",
+          "origin": "Germany",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Dietary claims",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "sauces",
+          "issue": "\"reduced sugar\" claim",
+          "origin": "Germany",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "EU protected designation",
+          "product_category": "Milk and milk products",
+          "commodity": "cheese",
+          "issue": "misleading denomination \"Halloumi\"",
+          "origin": "Czechia",
+          "notified_by": "Cyprus"
+        },
+        {
+          "classification": "EU protected designation",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "misleading denomination “Hallo umi”",
+          "origin": "Türkiye",
+          "notified_by": "Cyprus"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claim (e-marketed)",
+          "origin": "United",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims",
+          "origin": "Italy",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims",
+          "origin": "Austria",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "moringa powder",
+          "issue": "nutrition claims",
+          "origin": "Italy",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Fruits and vegetables",
+          "commodity": "goji berries",
+          "issue": "nutritional claims",
+          "origin": "China",
+          "notified_by": "Luxembourg"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Fruits and vegetables",
+          "commodity": "Organic claims",
+          "issue": "Herbs and spices rosemary glyphosate (0.25 mg/kg)",
+          "origin": "Albania",
+          "notified_by": "Denmark"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Fruits and vegetables",
+          "commodity": "Dietetic foods, food",
+          "issue": "meal replacements extension of best before date",
+          "origin": "Germany",
+          "notified_by": "Lithuania"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Fish and fish products",
+          "commodity": "cod loins (Gadus morhua) (frozen)",
+          "issue": "traceability defects (mismatch between addresses in transport documents vs inspection)",
+          "origin": "Iceland",
+          "notified_by": "Sweden"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Fish and fish products",
+          "commodity": "Meat and meat",
+          "issue": "bacon misdeclared meat content (80.9% instead of 95%)",
+          "origin": "Germany",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Milk and milk products",
+          "commodity": "food preparation with skimmed milk and palm oil",
+          "issue": "misdeclared protein content (6.7 g/100 g instead of 11 g/100 g)",
+          "origin": "Belgium",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Milk and milk products",
+          "commodity": "Prepared dishes and",
+          "issue": "snacks GMO corn >0.9% (MON89034, TC1507, GA21,",
+          "origin": "Philippines",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Milk and milk products",
+          "commodity": "Quantity (net, gross, weight, volume)",
+          "issue": "Fish and fish products milkfish (Chanos chanos) (frozen in glaze) inaccurate net weight declaration (range)",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Others (record tampering)",
+          "product_category": "Milk and milk products",
+          "commodity": "Feed additives",
+          "issue": "xylanase forgery of documents",
+          "origin": "China",
+          "notified_by": "Bulgaria"
+        },
+        {
+          "classification": "Others (record tampering)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey (blossom)",
+          "issue": "falsification of origin (Bulgaria instead of China)",
+          "origin": "Bulgaria",
+          "notified_by": "Greece"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cereals and bakery products",
+          "commodity": "biscuits",
+          "issue": "tetrahydrocannabinol (THC) (delta-9-THC: 1071 µg/kg), cannabidiol (CBD) (392 mg/kg)*",
+          "origin": "Czechia",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "tea",
+          "issue": "cannabidiol (CBD) (1780 mg/kg)*",
+          "origin": "Netherlands",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "tea",
+          "issue": "Ziziphora clinopodioides, Orthosiphonis Staminei, Hedysarum alpinum, Bergenia crassifolia, Rhodiola rosea*",
+          "origin": "Russia",
+          "notified_by": "Latvia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Confectionery",
+          "commodity": "chocolate products",
+          "issue": "tetrahydrocannabidiol (delta-9-THC:",
+          "origin": "Slovenia",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "cannabidiol (CBD) (1850 mg/kg)*",
+          "origin": "Netherlands",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "tetrahydrocannabinol (THC) (delta-9-THC:",
+          "origin": "Netherlands",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "nicotine (6 mg/item)*",
+          "origin": "United States",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "tetrahydrocannabinol (THC) (delta-9-THC:",
+          "origin": "Czechia",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Ajuga turkestanica (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "bovine reproductive organs (freeze-dried",
+          "origin": "United",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "cannabidiol (CBD) (e-marketed)*",
+          "origin": "France",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "evodiamine, hordenine, Mucuna pruriens",
+          "origin": "Slovakia",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "fly agaric (Amanita muscaria) (e-marketed)*",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "magnesium alpha-ketoglutarate (AKG) (e-",
+          "origin": "Austria",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Mucuna pruriens, e-marketed*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Mucuna pruriens, Juniperus sabina, Huperzia",
+          "origin": "Slovakia",
+          "notified_by": "France"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "N-acetylcysteine*",
+          "origin": "Spain",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (e-marketed)*",
+          "origin": "China",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "sildenafil (e-marketed)*",
+          "origin": "Hungary",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "sildenafil*",
+          "origin": "Peru",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Solanum nigrum (e-marketed)*",
+          "origin": "unknown",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "tadalafil (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Trametes versicolor (e-marketed)*",
+          "origin": "Poland",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "yohimbine (e-marketed)*",
+          "origin": "United Kingdom",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "yohimbine (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "oil (CBD)",
+          "issue": "cannabidiol (CBD) (e-marketed)*",
+          "origin": "Netherlands",
+          "notified_by": "Luxembourg"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Fruits and vegetables",
+          "commodity": "eagle fern",
+          "issue": "eagle fern (Pteridium aquilinum)*",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Fruits and vegetables",
+          "commodity": "prekese (Tetrapleura tetraptera) (organic)",
+          "issue": "prekese (Tetrapleura tetraptera)*",
+          "origin": "Belgium",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Herbs and spices",
+          "commodity": "flavoured herb",
+          "issue": "betel nuts (Areca catechu L)*",
+          "origin": "India",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Herbs and spices",
+          "commodity": "pan masala",
+          "issue": "betel nuts (Areca catechu L)*",
+          "origin": "India",
+          "notified_by": "Ireland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Herbs and spices",
+          "commodity": "spice mix",
+          "issue": "fenugreek leaves (Trigonella foenum-graecum)",
+          "origin": "India",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Nuts, nut products and seeds",
+          "commodity": "hemp seeds (organic)",
+          "issue": "tetrahydrocannabiphorol (THCP) (4.95 mg/kg)*",
+          "origin": "China",
+          "notified_by": "Latvia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Nuts, nut products and seeds",
+          "commodity": "Other food product /",
+          "issue": "Coriolus versicolor Coriolus versicolor",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Residue of pesticide(s) not approved for use in the EU",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "chocolate (organic)",
+          "issue": "chlorpyrifos (0.015 mg/kg)*",
+          "origin": "Belgium",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Residue of pesticide(s) not approved for use in the EU",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "herbal infusion",
+          "issue": "chlorpyrifos (0.027 mg/kg)",
+          "origin": "Poland",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Residue of pesticide(s) not approved for use in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "kelp powder (organic)",
+          "issue": "N,N-diethyl-meta-toluamide (DEET) (0.061 mg/kg)*",
+          "origin": "Netherlands",
+          "notified_by": "Bulgaria"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "ginseng extract",
+          "issue": "didecyldimethylammonium chloride (DDAC)",
+          "origin": "France",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "flavourings",
+          "issue": "",
+          "origin": "(organic)",
+          "notified_by": "(0.19 mg/kg)"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "bananas (organic)",
+          "issue": "chlorpyrifos-methyl (0.015 mg/kg)*",
+          "origin": "Ecuador",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "blackberries",
+          "issue": "thiophanate-methyl (0.30 mg/kg)",
+          "origin": "Bulgaria",
+          "notified_by": "Greece"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "celeriac",
+          "issue": "linuron (0.031 mg/kg)*",
+          "origin": "Belgium",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "cranberries",
+          "issue": "cyphenothrin (0.05 mg/kg), tetramethrin",
+          "origin": "Slovakia",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "cucumbers",
+          "issue": "omethoate (0.39 mg/kg), dimethoate (0.62 mg/kg)*",
+          "origin": "Romania",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "mushrooms",
+          "issue": "cyromazine (0.2 mg/kg)",
+          "origin": "Poland",
+          "notified_by": "Denmark"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "mushrooms (dried)",
+          "issue": "imazalil (0.031 mg/kg)",
+          "origin": "Bulgaria",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "plums",
+          "issue": "thiacloprid (0.036 mg/kg), tebuconazole",
+          "origin": "Poland",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "raspberries (frozen)",
+          "issue": "chlorpyrifos (0.018 mg/kg)*",
+          "origin": "Poland",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "tomatoes",
+          "issue": "chlorfenapyr (0.025 mg/kg)",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Fruits and vegetables",
+          "commodity": "watermelons",
+          "issue": "fluazifop (0.16 mg/kg)*",
+          "origin": "Spain",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Herbs and spices",
+          "commodity": "peppercorns",
+          "issue": "chlorpyrifos (0.031 mg/kg)*",
+          "origin": "Spain",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Food additives and",
+          "product_category": "Nuts, nut products and seeds",
+          "commodity": "poppy seeds",
+          "issue": "difenoconazole (0.21 mg/kg)",
+          "origin": "Slovakia",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "shrimps",
+          "issue": "nitrofuran (metabolite) furazolidone (AOZ) (0.31; 0.96 µg/kg)*",
+          "origin": "India",
+          "notified_by": "Denmark"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "shrimps (Penaeus monodon) (frozen)",
+          "issue": "sum of leucomalachite green and malachite green (0.42 μg/k g)",
+          "origin": "Bangladesh",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "DL-methionine",
+          "issue": "kanamycin (> Ccα )*",
+          "origin": "Netherlands",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Fish and fish products",
+          "commodity": "african catfish fillets (Clarias gariepinus) (frozen)",
+          "issue": "leucomalachite green (2.791; 2.9 µg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Hungary"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Fish and fish products",
+          "commodity": "nile tilapia fillets",
+          "issue": "crystal violet (0.71 µg/kg)*",
+          "origin": "China",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "beef",
+          "issue": "meloxicam (988.1 µg/kg)*",
+          "origin": "Poland",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "beef",
+          "issue": "withdrawal period not respected (meloxicam)",
+          "origin": "Poland",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "pork",
+          "issue": "diclofenac (16.8 µg/kg)*",
+          "origin": "Poland",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "chicken meat",
+          "issue": "salicylic acid (2942 μg/k g)",
+          "origin": "Netherlands",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "chicken meat (frozen)",
+          "issue": "doxycycline (235.66 µg/kg)*",
+          "origin": "Poland",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "chicken meat",
+          "issue": "doxycycline*",
+          "origin": "Poland",
+          "notified_by": "France"
+        },
+        {
+          "classification": "Feed additives",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "Smuggling",
+          "issue": "Cereals and bakery products biscuits illegal import, relabelling excluding egg ingredients*",
+          "origin": "Germany",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "tea (green)",
+          "issue": "attempt to illegally import*",
+          "origin": "China",
+          "notified_by": "Latvia"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Herbs and spices",
+          "commodity": "ginger (dried)",
+          "issue": "attempt to illegally import*",
+          "origin": "India",
+          "notified_by": "Croatia"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "custard preparations",
+          "issue": "milk ingredients, attempt to illegally import*",
+          "origin": "Nigeria",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "attempt to illegally import*",
+          "origin": "Moldova",
+          "notified_by": "European"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "meat and dairy ingredients, attempt to illegally import, traceability defects (absence of labelling)*",
+          "origin": "Romania",
+          "notified_by": "European Commission for Northern Ireland"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "meat ingredient, attempt to illegally import*",
+          "origin": "Moldova, Romania",
+          "notified_by": "European"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "meat ingredients, illegal import*",
+          "origin": "China",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "milk and egg ingredients, illegal import (e- marketed)*",
+          "origin": "United",
+          "notified_by": "Norway"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "milk and meat ingredients, attempt to illegally import",
+          "origin": "China",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "unknown operator, traceability defects (e-",
+          "origin": "Latvia",
+          "notified_by": "Finland"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "buns",
+          "issue": "pork and egg ingredients, attempt to illegally import*",
+          "origin": "Thailand",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "food products",
+          "issue": "milk and egg ingredients, illegal import,",
+          "origin": "Peru",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "food products",
+          "issue": "milk, egg and meat ingredients, attempt to illegally import*",
+          "origin": "Peru",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "sauces",
+          "issue": "attempt to illegally import*",
+          "origin": "United",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "Theft, resale and over run",
+          "issue": "Cereals and bakery products cereal-based foods for infants and young children theft (non-arrival at destination)*",
+          "origin": "Belgium",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "Nuts, nut products and",
+          "issue": "pistachios, theft of officially seized goods (elevated",
+          "origin": "Germany",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "seeds",
+          "issue": "",
+          "origin": "nutsmix",
+          "notified_by": "mycotoxin levels and spoilage)"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "placing on the market without registration (e- marketed)",
+          "origin": "Slovakia",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "placing on the market without registration,",
+          "origin": "Germany",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "placing on the market without registration, health claims",
+          "origin": "Czechia",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "fortified food",
+          "issue": "unregistered operator, unsuitable production",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Eggs and egg products",
+          "commodity": "eggs",
+          "issue": "unauthorised operator, traceability defects",
+          "origin": "Belgium",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey",
+          "issue": "unauthorised sale (e-marketed)",
+          "origin": "Yemen",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "meat products",
+          "issue": "unauthorised operator",
+          "origin": "France",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "duck meat",
+          "issue": "unauthorised operator",
+          "origin": "Italy",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "kebab meat",
+          "issue": "unauthorised operator, traceability defects",
+          "origin": "Poland",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "kebab meat",
+          "issue": "unauthorised operator, traceability defects",
+          "origin": "Poland",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "meat (frozen)",
+          "issue": "unauthorised operator, traceability defects",
+          "origin": "Luxembourg",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "Others (implicit claim violations)",
+          "issue": "Dietetic foods, food supplements and fortified foods food supplements traceability defects (absence of identification marks)",
+          "origin": "Spain",
+          "notified_by": "Portugal"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "beef fat",
+          "issue": "unsuitable packaging and storage conditions",
+          "origin": "Poland",
+          "notified_by": "Sweden"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "veal products",
+          "issue": "breach of official movement restrictions",
+          "origin": "Netherlands",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "transport temperature",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "transport temperature",
+          "origin": "Netherlands",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Other food product / mixed",
+          "commodity": "meat products",
+          "issue": "transport temperature",
+          "origin": "Bulgaria",
+          "notified_by": "Belgium"
+        }
+      ],
+      "errors": [],
+      "pages": 10,
+      "text_len": 21281,
+      "total_suspicions": 170,
+      "year": 2026,
+      "month": "October",
+      "month_num": 10,
+      "filename": "ff_ffn_monthly-report_202610.pdf",
+      "uuid": "dd470b45-3ac7-40b5-8d41-1ab5c37342c4",
+      "source_url": "https://food.ec.europa.eu/document/download/dd470b45-3ac7-40b5-8d41-1ab5c37342c4_en?filename=ff_ffn_monthly-report_202610.pdf",
+      "in_cross_window": true
+    },
+    {
+      "file": "ff_ffn_monthly-report_202611.pdf",
+      "figures": {
+        "by_product_category": {
+          "Cephalopods and products thereof": 1,
+          "Eggs and egg products": 1,
+          "Food contact materials": 1,
+          "Water for human consumption (other)": 1,
+          "Natural mineral water": 1,
+          "Alcoholic beverages": 2,
+          "Herbs and spices": 2,
+          "Poultry meat and poultry meat products": 4,
+          "Feed materials": 4,
+          "Prepared dishes and snacks": 4,
+          "Milk and milk products": 5,
+          "Nuts, nut products and seeds": 5,
+          "Crustaceans and products thereof": 5,
+          "Honey and royal jelly": 6,
+          "Non-alcoholic beverages": 6,
+          "Cocoa and cocoa preparations, coffee and tea": 6,
+          "Meat and meat products (other than poultry)": 7,
+          "Fats and oils": 7,
+          "Soups, broths, sauces and condiments": 7,
+          "Cereals and bakery products": 8,
+          "Fish and fish products": 11,
+          "Fruits and vegetables": 12,
+          "Confectionery": 13,
+          "Other food product / mixed": 16,
+          "Dietetic foods, food supplements and fortified foods": 48
+        },
+        "by_fraud_category": {
+          "Record tampering": 42,
+          "Product tampering": 46,
+          "Other non-compliances (implicit claim violations)": 95
+        },
+        "by_detection_source": {
+          "Whistleblower information": 1,
+          "Company's own check": 9,
+          "Monitoring of media": 21,
+          "Consumer complaint": 22,
+          "Border control": 32,
+          "Market control": 98
+        }
+      },
+      "cases": [
+        {
+          "classification": "Additives not compliant with EU MLsi",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "acesulfame K (E 950) (956.35 mg/kg)*",
+          "origin": "Brazil",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Additives not compliant with EU MLsi",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "glycyrrhizin (2401 mg/kg)*",
+          "origin": "United Kingdom",
+          "notified_by": "France"
+        },
+        {
+          "classification": "Additives not compliant with EU MLsi",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "shrimps (Penaeus",
+          "issue": "sulphur dioxide (E 220) (166 mg/kg)*",
+          "origin": "Ecuador",
+          "notified_by": "Portugal"
+        },
+        {
+          "classification": "Additives not compliant with EU MLsi",
+          "product_category": "Fruits and vegetables",
+          "commodity": "apricots (dried)",
+          "issue": "sulphur dioxide (E 220) (2270 mg/kg)*",
+          "origin": "Bosnia and Herzegovina",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Additives not compliant with EU MLsi",
+          "product_category": "Fruits and vegetables",
+          "commodity": "Soups, broths, sauces",
+          "issue": "sauce sorbic acid (E 200) (634 mg/kg), benzoic acid",
+          "origin": "Mexico",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Fats and oils",
+          "commodity": "blend of sunflower and olive oil",
+          "issue": "other vegetable oils",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Fats and oils",
+          "commodity": "olive oil",
+          "issue": "other oil(s)",
+          "origin": "Portugal",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey",
+          "issue": "beet sugar syrup",
+          "origin": "Greece",
+          "notified_by": "Sweden"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey",
+          "issue": "foreign alpha-amylases (Aspergillus oryzae)",
+          "origin": "Slovakia",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey",
+          "issue": "foreign amylase (Aspergillus oryzae), non- compliant origin labelling of honey blend (EU/non-EU)",
+          "origin": "Slovakia",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey",
+          "issue": "foreign amylases (Aspergillus oryzae)",
+          "origin": "Slovakia",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey",
+          "issue": "foreign amylases (Bacillus amyloliquefaciens, Aspergillus oryzae)",
+          "origin": "Belgium",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Adulteration (ingredient dilution)",
+          "product_category": "Honey and royal jelly",
+          "commodity": "honey (organic)",
+          "issue": "foreign alpha-amylase (Aspergillus oryzae)",
+          "origin": "Germany",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Cereals and bakery products",
+          "commodity": "burger bun",
+          "issue": "misdeclared ingredients (absence of dairy products), misdeclared fat content (3.3 g/100 g instead of 8.9 g/100 g)",
+          "origin": "France",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Confectionery",
+          "commodity": "milk chocolate",
+          "issue": "misleading product denomination, absence of",
+          "origin": "Poland",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "misdeclared milk content (milk fat content analysed: 0.9% vs milk powder labelled: 14%)",
+          "origin": "Poland",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (ingredient substitution)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "misleading claims and picturing \"vanilla\" and 0",
+          "origin": "g), Austria",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (species substitution)",
+          "product_category": "Fats and oils",
+          "commodity": "olive oil",
+          "issue": "sunflower oil",
+          "origin": "Greece",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Adulteration (species substitution)",
+          "product_category": "Fish and fish products",
+          "commodity": "pink cusk-eels",
+          "issue": "mismatch in species indication between",
+          "origin": "New Zealand",
+          "notified_by": "Cyprus"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "cake decorations",
+          "issue": "titanium dioxide (E 171)*",
+          "origin": "United Kingdom",
+          "notified_by": "Ireland"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "carrageenan (E 407), guar gum (E 412),",
+          "origin": "Netherlands",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "konjac (E 425)*",
+          "origin": "China",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "titanium dioxide (E 171)*",
+          "origin": "China",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "titanium dioxide (E 171)*",
+          "origin": "Italy, Spain",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Feed materials",
+          "commodity": "algae (for feed) (dried)",
+          "issue": "butylated hydroxyanisole (BHA) (E 320),",
+          "origin": "United States",
+          "notified_by": "Switzerland"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fish and fish products",
+          "commodity": "pangasius fillets (Pangasianodon hypophthalmus) (frozen in glaze)",
+          "issue": "sodium carbonates (E 500) (1032.6 mg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fish and fish products",
+          "commodity": "pangasius fillets",
+          "issue": "sodium carbonates (E 500) (7433.8 mg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fish and fish products",
+          "commodity": "swordfish (Xiphias gladius) (chilled)",
+          "issue": "nitrates (32 mg/kg)",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "artichokes (in",
+          "issue": "sulphur dioxide (E 220) (177.5 mg/kg)*",
+          "origin": "Egypt",
+          "notified_by": "Greece"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "Chinese cabbage",
+          "issue": "perchlorate (0.15 mg/kg)*",
+          "origin": "Netherlands",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "tomato paste",
+          "issue": "allura red AC (E 129)*",
+          "origin": "China",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "vegetables mix",
+          "issue": "calcium carbonate (E 170)*",
+          "origin": "United Kingdom",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "Meat and meat",
+          "issue": "beef frozen close to expiry date with extension of best before date",
+          "origin": "Belgium",
+          "notified_by": "Estonia"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "drinks (coconut)",
+          "issue": "brilliant blue FCF (E 133)",
+          "origin": "Thailand",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Other food product / mixed",
+          "commodity": "instant powder",
+          "issue": "titanium dioxide (E 171)*",
+          "origin": "Philippines",
+          "notified_by": "Finland"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Other food product / mixed",
+          "commodity": "instant powder mix for drinks preparation",
+          "issue": "titanium dioxide (E 171)*",
+          "origin": "Philippines",
+          "notified_by": "Finland"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Other food product / mixed",
+          "commodity": "jam",
+          "issue": "benzoic acid (482 mg/kg) (undeclared)",
+          "origin": "Lebanon",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "snacks",
+          "issue": "sunset yellow FCF (E 110)*",
+          "origin": "Türkiye",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "lemon pickles",
+          "issue": "ethylene oxide (0.12 mg/kg), self-evident",
+          "origin": "India",
+          "notified_by": "Malta"
+        },
+        {
+          "classification": "Unapproved process (concealment, enhancement)",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "sauce",
+          "issue": "benzoic acid (E 210), tartrazine (E 102), brilliant blue FCF (E 133)",
+          "origin": "India",
+          "notified_by": "Denmark"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "tartrazine (E 102)",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "shrimps (Litopenaeus vannamei) (chilled, cooked)",
+          "issue": "sulphur dioxide (E 220) (184 mg/kg)*",
+          "origin": "Ecuador",
+          "notified_by": "Portugal"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Fats and oils",
+          "commodity": "walnut oil",
+          "issue": "refining",
+          "origin": "United",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "apricots (dried)",
+          "issue": "sulphur dioxide (E 220) (1260 mg/kg)*",
+          "origin": "Afghanistan",
+          "notified_by": "Switzerland"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Fruits and vegetables",
+          "commodity": "raisins",
+          "issue": "sulphur dioxide (E 220) (324 mg/kg)*",
+          "origin": "Türkiye",
+          "notified_by": "Switzerland"
+        },
+        {
+          "classification": "Undeclared process (concealment, enhancement)",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "kebab meat",
+          "issue": "diphosphates (E 450) (1.077 g/100 g)",
+          "origin": "Greece",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "EU protected designation",
+          "product_category": "Milk and milk products",
+          "commodity": "cheese",
+          "issue": "evocation of \"Halloumi\" (e-marketed)",
+          "origin": "Sweden",
+          "notified_by": "Cyprus"
+        },
+        {
+          "classification": "EU protected designation",
+          "product_category": "Milk and milk products",
+          "commodity": "cheese",
+          "issue": "evocation of “Halloumi” (e-marketed)",
+          "origin": "Belgium",
+          "notified_by": "Cyprus"
+        },
+        {
+          "classification": "EU protected designation",
+          "product_category": "Milk and milk products",
+          "commodity": "cheese",
+          "issue": "misleading denomination \"Halloumi\" (e- marketed)",
+          "origin": "Greece",
+          "notified_by": "Cyprus"
+        },
+        {
+          "classification": "EU protected designation",
+          "product_category": "Milk and milk products",
+          "commodity": "Intellectual Property",
+          "issue": "Fruits and vegetables khakis fraudulent use of another operator",
+          "origin": "unknown",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "EU protected designation",
+          "product_category": "Milk and milk products",
+          "commodity": "Rights",
+          "issue": "",
+          "origin": "identification",
+          "notified_by": "origin"
+        },
+        {
+          "classification": "EU protected designation",
+          "product_category": "Milk and milk products",
+          "commodity": "Method of capture and of production",
+          "issue": "Meat and meat products (other than poultry) sheep carcasses failure to remove spinal cords (specified risk material – SRM), traceability defects",
+          "origin": "Germany",
+          "notified_by": "Sweden"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Milk and milk products",
+          "commodity": "Cereals and bakery",
+          "issue": "breakfast cereals unsubstantiated health claim (e-marketed)",
+          "origin": "Ireland",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "tea (organic)",
+          "issue": "health claims (e-marketed)",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims",
+          "origin": "Netherlands",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims",
+          "origin": "United Kingdom",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims",
+          "origin": "Slovenia",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "Sweden",
+          "notified_by": "Norway"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "United States",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "Austria",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "Germany",
+          "notified_by": "Denmark"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "France",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "Portugal",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "Czechia",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "health claims (e-marketed)",
+          "origin": "France",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "Natural mineral water",
+          "issue": "mineral water unsubstantiated nutrition claim",
+          "origin": "Poland",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "energy drinks",
+          "issue": "nutritional claims",
+          "origin": "Ireland",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "soft drinks",
+          "issue": "health claims (e-marketed)",
+          "origin": "Ireland",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "Organic claims",
+          "issue": "Cocoa and cocoa preparations, coffee and tea coffee (organic) glyphosate (0.069 mg/kg)",
+          "origin": "India",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "Dietetic foods, food",
+          "issue": "food supplements (organic) lambda-cyhalothrin (0.25 mg/kg), lufenuron (0.31 mg/kg)",
+          "origin": "Egypt",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "puree (fruit) (organic)",
+          "issue": "chlorate (0.040 mg/kg)",
+          "origin": "Spain",
+          "notified_by": "Finland"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "spirit drinks",
+          "issue": "misleading picturing of mango fruit (flavouring) and information \"with tequila\" (unspecified content)",
+          "origin": "Czechia",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "Cephalopods and products thereof",
+          "issue": "deep-sea scallops glaze (undeclared), misdeclared salt content (1.45 g/100 g instead of 1.0 g/100 g)",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Cereals and bakery products",
+          "commodity": "biscuits",
+          "issue": "misdeclared fat content (28.8 g/100 g instead of 20 g/100 g)",
+          "origin": "Poland",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Nutrition and health claims",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "misdeclared sugar content (86 g/100 g",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Fats and oils",
+          "commodity": "extra virgin olive",
+          "issue": "virgin olive oil",
+          "origin": "Spain",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Milk and milk products",
+          "commodity": "cheese",
+          "issue": "misdeclared fat content (22.5 g/100 g instead of 17.5 g/100 g)",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "drinks (blackberry-",
+          "issue": "misleading picturing (blackberries), blackberry",
+          "origin": "Poland",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "soft drinks",
+          "issue": "misdeclared content of vitamin A (0.5 mg/100 ml instead of 0.9 mg/100 ml), vitamin C (0.5 mg/100 ml instead of 6 mg/100 ml)",
+          "origin": "Poland",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "Quantity (net, gross, weight, volume)",
+          "issue": "Fish and fish products elongate incorrect net weight declaration",
+          "origin": "Vietnam",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Nuts, nut products and seeds",
+          "commodity": "chestnuts",
+          "issue": "misdeclared net weight (1.40 kg instead of 1.50 kg)",
+          "origin": "Italy",
+          "notified_by": "Austria"
+        },
+        {
+          "classification": "Others (record tampering)",
+          "product_category": "Nuts, nut products and seeds",
+          "commodity": "Meat and meat",
+          "issue": "bovine casings forgery of documents (falsification of origin)",
+          "origin": "unknown origin",
+          "notified_by": "Sweden"
+        },
+        {
+          "classification": "Others (record tampering)",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "altered best before dates, transport temperature",
+          "origin": "Netherlands",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Fish and fish products",
+          "commodity": "spotted wolffish",
+          "issue": "forgery of documents (non-food grade diverted to food)",
+          "origin": "Norway",
+          "notified_by": "Latvia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cereals and bakery products",
+          "commodity": "rice sticks",
+          "issue": "GMO (p35S, tNOS: 0.01%)*",
+          "origin": "China",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cereals and bakery products",
+          "commodity": "snacks",
+          "issue": "GMO (CaMV35S, tNOS)*",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cereals and bakery products",
+          "commodity": "snacks",
+          "issue": "GMO (p35S, tNOS)*",
+          "origin": "China",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cereals and bakery products",
+          "commodity": "snacks",
+          "issue": "GMO (p35S, tNOS, Cry1Ab/Cry1Ac)*",
+          "origin": "China",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "herbal infusion (organic)",
+          "issue": "hemp flowers*",
+          "origin": "Spain",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "tea",
+          "issue": "greater celandine (Chelidonium majus L.) (e-",
+          "origin": "Poland,",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "tea",
+          "issue": "Orthosiphon stamineus, Rhodiola quadrifida, Xerochrysum, Tussilago farfara, Plantago major roots, Echinacea purpureae, Arctium lappa, Crataegus, Arctostaphylos uva-ursi, Hedysarum neglectum, Rhodiola rosea*",
+          "origin": "Russia",
+          "notified_by": "Latvia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Confectionery",
+          "commodity": "sweets",
+          "issue": "cannabidiol (CBD) (50 mg/item) (e-marketed)*",
+          "origin": "France",
+          "notified_by": "Estonia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "berberine (e-marketed)*",
+          "origin": "Slovenia",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "cannabidiol (CBD) (e-marketed)*",
+          "origin": "Austria",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "evodiamine (e-marketed)*",
+          "origin": "China",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "tadalafil (e-marketed)*",
+          "origin": "Slovakia",
+          "notified_by": "Hungary"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "yohimbe bark (hydrochloride) (e-marketed)*",
+          "origin": "China",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "yohimbine (hydrochloride), yohimbe bark (e- marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "1,3-dimethylamylamine (DMAA) (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "cannabidiol (CBD) (e-marketed)*",
+          "origin": "United Kingdom",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "cannabidiol (CBD)-,n βicotinamide mononucleotide- N(βMN) (e-marketed)",
+          "origin": "Germany,",
+          "notified_by": "Bulgaria"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "catalase, health claims (e-marketed)",
+          "origin": "Slovakia",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "gamma-aminobutyric acid (GABA) (500 mg)",
+          "origin": "Spain",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "gamma-aminobutyric acid (GABA) (500 mg/dosage)*",
+          "origin": "Spain",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "gamma-aminobutyric acid (GABA)",
+          "origin": "Czechia",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "gamma-aminobutyric acid (GABA) (800 mg/day)*",
+          "origin": "Netherlands",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "gamma-aminobutyric acid (GABA) (up to",
+          "origin": "Spain",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Lytta vesicatoria (e-marketed)*",
+          "origin": "Netherlands",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "melatonin (3 or 5 mg/day)",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Mucuna pruriens (1000 mg/day), health claims (e-marketed)*",
+          "origin": "Slovakia",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Mucuna pruriens (153 mg/day) (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "Mucuna pruriens (e-marketed)*",
+          "origin": "Slovakia",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "N-acetylcysteine*",
+          "origin": "Spain",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (1500 mg/day) (e-marketed)*",
+          "origin": "Germany",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (400 mg/day) (e-marketed)*",
+          "origin": "Portugal",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (750 mg/day) (e-marketed)*",
+          "origin": "Germany",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "pancreatin (e-marketed)*",
+          "origin": "United States",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "tetrahydrocannabinol (THC) (0.122 mg/item)*",
+          "origin": "Netherlands",
+          "notified_by": "France"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "tri-creatine malate (e-marketed)*",
+          "origin": "Latvia",
+          "notified_by": "Estonia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements",
+          "issue": "yohimbe bark (e-marketed)*",
+          "origin": "unknown",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Dietetic foods, food supplements and fortified foods",
+          "commodity": "food supplements (organic)",
+          "issue": "Mucuna pruriens (800 mg/day) (e-marketed)*",
+          "origin": "Estonia",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Fruits and vegetables",
+          "commodity": "banana blossom",
+          "issue": "banana blossom*",
+          "origin": "Sri Lanka",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Herbs and spices",
+          "commodity": "nettle extract (Urtica fissa E. Pritz.)",
+          "issue": "nettle extract (Urtica fissa E. Pritz.)*",
+          "origin": "China",
+          "notified_by": "Latvia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Herbs and spices",
+          "commodity": "paprika powder",
+          "issue": "benzo(a)pyrene (17.4 µg/kg)*",
+          "origin": "Spain",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Non-alcoholic beverages",
+          "commodity": "soft drinks (carbonated)",
+          "issue": "GMO corn (undeclared), misdeclared sugar content (10.5 g/100 ml instead of 7.6 g/100 ml)",
+          "origin": "Netherlands",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "tetrahydrocannabinol (THC),",
+          "origin": "Czechia, Spain",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Other food product / mixed",
+          "commodity": "food supplements, sweets",
+          "issue": "cannabidiol (CBD) (e-marketed)*",
+          "origin": "United Kingdom",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Other food product / mixed",
+          "commodity": "honey products,",
+          "issue": "sildenafil (undeclared) (e-marketed)",
+          "origin": "Lithuania",
+          "notified_by": "Latvia"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Other food product / mixed",
+          "commodity": "mushroom powder",
+          "issue": "Chaga mushroom (Inonotus obliquus), Cordyceps sinensis*",
+          "origin": "China",
+          "notified_by": "Lithuania"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Prepared dishes and snacks",
+          "commodity": "food preparations",
+          "issue": "Angelica dahurica, Perilla frutescens*",
+          "origin": "China",
+          "notified_by": "Spain"
+        },
+        {
+          "classification": "Food, ingredient not authorised in the EU",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "palm cream",
+          "issue": "Aidan fruit (Tetrapleura tetraptera)*",
+          "origin": "Ghana",
+          "notified_by": "Sweden"
+        },
+        {
+          "classification": "Illegal trade (CITES, IUU)",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "crabs (Portunus",
+          "issue": "documentation mismatch (undeclared clams),",
+          "origin": "Tunisia",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Illegal trade (CITES, IUU)",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "crabs (Portunus sp.)",
+          "issue": "documentation mismatch (undeclared clams), illegal fishing*",
+          "origin": "Tunisia",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Illegal trade (CITES, IUU)",
+          "product_category": "Crustaceans and products thereof",
+          "commodity": "crabs (Portunus",
+          "issue": "documentation mismatch (undeclared clams),",
+          "origin": "Tunisia",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Residue of pesticide(s) not approved for use in the EU",
+          "product_category": "Fruits and vegetables",
+          "commodity": "oranges",
+          "issue": "phosmet (0.012 mg/kg)*",
+          "origin": "Portugal",
+          "notified_by": "France"
+        },
+        {
+          "classification": "Residue of pesticide(s) not approved for use in the EU",
+          "product_category": "Fruits and vegetables",
+          "commodity": "peppers",
+          "issue": "clothianidin (0.15 mg/kg), furmecyclox",
+          "origin": "France",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Residue of pesticide(s) not approved for use in the EU",
+          "product_category": "Fruits and vegetables",
+          "commodity": "vine leaves",
+          "issue": "dimethomorph (1.4 mg/kg)",
+          "origin": "Greece",
+          "notified_by": "Denmark"
+        },
+        {
+          "classification": "Residue of pesticide(s) not approved for use in the EU",
+          "product_category": "Fruits and vegetables",
+          "commodity": "Nuts, nut products and",
+          "issue": "pistachios clothianidin (0.082 mg/kg)",
+          "origin": "Spain",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Fish and fish products",
+          "commodity": "carp (Cyprinus carpio carpio)",
+          "issue": "leucomalachite green (3.86 µg/kg)*",
+          "origin": "Hungary",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Fish and fish products",
+          "commodity": "nile tilapia fillets",
+          "issue": "crystal violet (0.5 µg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Fish and fish products",
+          "commodity": "nile tilapia fillets (Oreochromis niloticus) (frozen)",
+          "issue": "crystal violet (0.78 µg/kg)*",
+          "origin": "China",
+          "notified_by": "Slovenia"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Fish and fish products",
+          "commodity": "salmon trout",
+          "issue": "brilliant green (0.30 μg/kg), sum of brillia green and leuco brilliant green (0.38 μ g/",
+          "origin": "nt Italy kg)",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "frog legs (frozen)",
+          "issue": "ofloxacin (4.25 µg/kg), nitrofuran (metabolite) furazolidone (AOZ) (0.61 µg/kg)*",
+          "origin": "Vietnam",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Meat and meat products (other than poultry)",
+          "commodity": "sheep casings",
+          "issue": "semicarbazide (12.9 µg/kg)",
+          "origin": "Germany",
+          "notified_by": "Croatia"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "chicken meat (chilled)",
+          "issue": "doxycycline (134 µg/kg)*",
+          "origin": "Poland",
+          "notified_by": "Poland"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "Smuggling",
+          "issue": "Cereals and bakery biscuits eggs and milk ingredients, illegal import*",
+          "origin": "Iran",
+          "notified_by": "Sweden"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Cocoa and cocoa preparations, coffee and tea",
+          "commodity": "tea",
+          "issue": "attempt to illegally import*",
+          "origin": "India",
+          "notified_by": "Croatia"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Fats and oils",
+          "commodity": "extra virgin olive",
+          "issue": "traceability defects (false destination)",
+          "origin": "Italy",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Fats and oils",
+          "commodity": "olive oil",
+          "issue": "traceability defects (mismatch in quantities and addresses between documents, absence of labelling)",
+          "origin": "Greece",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Residues of veterinary medicines not compliant with EU MRLsii",
+          "product_category": "Food contact materials",
+          "commodity": "kitchenware",
+          "issue": "illegal import*",
+          "origin": "China",
+          "notified_by": "Denmark"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "chicken breading mix",
+          "issue": "egg ingredients, attempt to illegally import*",
+          "origin": "South Korea",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "animal ingredients, attempt to illegally",
+          "origin": "Moldova",
+          "notified_by": "Ireland"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "attempt to illegally import, traceability defects (absence of labelling), transport temperature*",
+          "origin": "Moldova",
+          "notified_by": "European Commission for United Kingdom (Northern Ireland)"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "attempt to illegally import, traceability defects (absence of labelling), transport temperature*",
+          "origin": "Moldova",
+          "notified_by": "European"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "meat, dairy and egg ingredients, attempt to illegally import*",
+          "origin": "China",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "meat, dairy and egg ingredients, illegal",
+          "origin": "China",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "milk ingredients, illegal import",
+          "origin": "Syria",
+          "notified_by": "Germany"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "chicken based",
+          "issue": "illegal import",
+          "origin": "Iran",
+          "notified_by": "Sweden"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "chicken meat",
+          "issue": "illegal import, misdeclared origin (Belgium and Spain instead of China and Brazil)*",
+          "origin": "Belgium",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Poultry meat and poultry meat products",
+          "commodity": "Prepared dishes and",
+          "issue": "snacks milk ingredients, illegal import*",
+          "origin": "China",
+          "notified_by": "Italy"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "chicken broth",
+          "issue": "animal ingredients, illegal import*",
+          "origin": "Thailand",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "sausages",
+          "issue": "beef ingredient, attempt to illegally import*",
+          "origin": "South Korea",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unknown",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "tomato soup",
+          "issue": "illegal import*",
+          "origin": "United Kingdom",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Soups, broths, sauces and condiments",
+          "commodity": "Dietetic foods, food",
+          "issue": "food supplements unauthorised operator*",
+          "origin": "United Kingdom",
+          "notified_by": "Cyprus"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Other food product / mixed",
+          "commodity": "food products",
+          "issue": "unauthorised operator",
+          "origin": "Germany",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Other food product / mixed",
+          "commodity": "Water for human",
+          "issue": "natural mineral not recognised by any Member State",
+          "origin": "Türkiye",
+          "notified_by": "Belgium"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Other food product / mixed",
+          "commodity": "Others (implicit claim violations)",
+          "issue": "Eggs and egg products eggs traceability defect (incorrect destination)",
+          "origin": "Ukraine",
+          "notified_by": "Czechia"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Feed materials",
+          "commodity": "fish meal",
+          "issue": "documentation mismatch*",
+          "origin": "Mexico",
+          "notified_by": "Norway"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Fish and fish products",
+          "commodity": "salmon flakes",
+          "issue": "unauthorised operator*",
+          "origin": "Netherlands",
+          "notified_by": "Netherlands"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Nuts, nut products and seeds",
+          "commodity": "groundnuts",
+          "issue": "traceability defects (absence of import",
+          "origin": "Egypt",
+          "notified_by": "Cyprus"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Nuts, nut products and seeds",
+          "commodity": "sesame seeds",
+          "issue": "documentation mismatch*",
+          "origin": "Nigeria",
+          "notified_by": "Greece"
+        },
+        {
+          "classification": "Unauthorised origin (country, operators, establishments… )",
+          "product_category": "Nuts, nut products and seeds",
+          "commodity": "Poultry meat and",
+          "issue": "sausages traceability defects (absence of approval",
+          "origin": "Germany",
+          "notified_by": "Belgium"
+        }
+      ],
+      "errors": [],
+      "pages": 11,
+      "text_len": 23128,
+      "total_suspicions": 183,
+      "year": 2026,
+      "month": "November",
+      "month_num": 11,
+      "filename": "ff_ffn_monthly-report_202611.pdf",
+      "uuid": "c20d5b31-5d21-4b51-ab39-86fc1eaae1d7",
+      "source_url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en?filename=ff_ffn_monthly-report_202611.pdf",
       "in_cross_window": true
     }
   ]

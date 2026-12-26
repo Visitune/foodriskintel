@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T03:09:29.765007",
+  "generated_at": "2026-12-26T13:15:31.648658",
   "window": {
     "start": "2024-06",
-    "end": "2026-09",
-    "months": 28
+    "end": "2026-11",
+    "months": 30
   },
   "summary": {
-    "months_in_window": 28,
-    "months_with_both_sources": 27,
+    "months_in_window": 30,
+    "months_with_both_sources": 29,
     "months_ffn_only": 1,
-    "ffn_total_in_window": 5714,
-    "ifs_recalls_total_in_window": 19404
+    "ffn_total_in_window": 6067,
+    "ifs_recalls_total_in_window": 20814
   },
   "cross": [
     {
@@ -403,6 +403,34 @@
       "ifs_food_fraud_count": 0,
       "ifs_url": "https://www.ifs-certification.com/images/ifs_documents/IFS_Trend_Risk_Report_September_2026_EN.pdf",
       "ffn_url": "https://food.ec.europa.eu/document/download/12810acc-99a7-4cb1-b63b-6ba75d01fb52_en?filename=ff_ffn_monthly-report_202609.pdf",
+      "in_cross_window": true
+    },
+    {
+      "month": "2026-10",
+      "year": 2026,
+      "month_num": 10,
+      "ffn_total_suspicions": 170,
+      "ffn_cases": 163,
+      "ffn_top_product": "Dietetic foods, food supplements and fortified foods",
+      "ifs_present": true,
+      "ifs_recalls_total": 803,
+      "ifs_food_fraud_count": 0,
+      "ifs_url": "https://www.ifs-certification.com/images/ifs_documents/IFS_Trend_Risk_Report_October_2026_EN.pdf",
+      "ffn_url": "https://food.ec.europa.eu/document/download/dd470b45-3ac7-40b5-8d41-1ab5c37342c4_en?filename=ff_ffn_monthly-report_202610.pdf",
+      "in_cross_window": true
+    },
+    {
+      "month": "2026-11",
+      "year": 2026,
+      "month_num": 11,
+      "ffn_total_suspicions": 183,
+      "ffn_cases": 177,
+      "ffn_top_product": "Dietetic foods, food supplements and fortified foods",
+      "ifs_present": true,
+      "ifs_recalls_total": 607,
+      "ifs_food_fraud_count": 0,
+      "ifs_url": "https://www.ifs-certification.com/images/ifs_documents/IFS_Trend_Risk_Report_November_2026_EN.pdf",
+      "ffn_url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en?filename=ff_ffn_monthly-report_202611.pdf",
       "in_cross_window": true
     }
   ],
@@ -2229,6 +2257,112 @@
         "Market control": 82
       },
       "cases_count": 156
+    },
+    {
+      "id": "2026-10",
+      "year": 2026,
+      "month": "October",
+      "month_num": 10,
+      "publication_date": "2026-10",
+      "filename": "ff_ffn_monthly-report_202610.pdf",
+      "source_url": "https://food.ec.europa.eu/document/download/dd470b45-3ac7-40b5-8d41-1ab5c37342c4_en?filename=ff_ffn_monthly-report_202610.pdf",
+      "uuid": "dd470b45-3ac7-40b5-8d41-1ab5c37342c4",
+      "in_cross_window": true,
+      "total_suspicions": 170,
+      "by_product_category": {
+        "Cephalopods and products thereof": 1,
+        "Food additives and flavourings": 1,
+        "Bivalve molluscs and products thereof": 1,
+        "Alcoholic beverages": 1,
+        "Feed materials": 1,
+        "Eggs and egg products": 1,
+        "Feed additives": 2,
+        "Nuts, nut products and seeds": 3,
+        "Crustaceans and products thereof": 3,
+        "Soups, broths, sauces and condiments": 3,
+        "Fats and oils": 3,
+        "Milk and milk products": 3,
+        "Honey and royal jelly": 5,
+        "Cocoa and cocoa preparations, coffee and tea": 7,
+        "Cereals and bakery products": 7,
+        "Prepared dishes and snacks": 8,
+        "Herbs and spices": 9,
+        "Fish and fish products": 9,
+        "Confectionery": 9,
+        "Poultry meat and poultry meat products": 10,
+        "Meat and meat products (other than poultry)": 12,
+        "Other food product / mixed": 16,
+        "Fruits and vegetables": 22,
+        "Dietetic foods, food supplements and fortified foods": 33
+      },
+      "by_fraud_category": {
+        "Record tampering": 22,
+        "Product tampering": 48,
+        "Other non-compliances (implicit claim violations)": 100
+      },
+      "by_detection_source": {
+        "Whistleblower information": 1,
+        "Food poisoning": 1,
+        "Consumer complaint": 13,
+        "Monitoring of media": 14,
+        "Company's own check": 16,
+        "Border control": 29,
+        "Market control": 96
+      },
+      "cases_count": 163
+    },
+    {
+      "id": "2026-11",
+      "year": 2026,
+      "month": "November",
+      "month_num": 11,
+      "publication_date": "2026-11",
+      "filename": "ff_ffn_monthly-report_202611.pdf",
+      "source_url": "https://food.ec.europa.eu/document/download/c20d5b31-5d21-4b51-ab39-86fc1eaae1d7_en?filename=ff_ffn_monthly-report_202611.pdf",
+      "uuid": "c20d5b31-5d21-4b51-ab39-86fc1eaae1d7",
+      "in_cross_window": true,
+      "total_suspicions": 183,
+      "by_product_category": {
+        "Cephalopods and products thereof": 1,
+        "Eggs and egg products": 1,
+        "Food contact materials": 1,
+        "Water for human consumption (other)": 1,
+        "Natural mineral waters": 1,
+        "Alcoholic beverages": 2,
+        "Herbs and spices": 2,
+        "Poultry meat and poultry meat products": 4,
+        "Feed materials": 4,
+        "Prepared dishes and snacks": 4,
+        "Milk and milk products": 5,
+        "Nuts, nut products and seeds": 5,
+        "Crustaceans and products thereof": 5,
+        "Honey and royal jelly": 6,
+        "Non-alcoholic beverages": 6,
+        "Cocoa and cocoa preparations, coffee and tea": 6,
+        "Meat and meat products (other than poultry)": 7,
+        "Fats and oils": 7,
+        "Soups, broths, sauces and condiments": 7,
+        "Cereals and bakery products": 8,
+        "Fish and fish products": 11,
+        "Fruits and vegetables": 12,
+        "Confectionery": 13,
+        "Other food product / mixed": 16,
+        "Dietetic foods, food supplements and fortified foods": 48
+      },
+      "by_fraud_category": {
+        "Record tampering": 42,
+        "Product tampering": 46,
+        "Other non-compliances (implicit claim violations)": 95
+      },
+      "by_detection_source": {
+        "Whistleblower information": 1,
+        "Company's own check": 9,
+        "Monitoring of media": 21,
+        "Consumer complaint": 22,
+        "Border control": 32,
+        "Market control": 98
+      },
+      "cases_count": 177
     }
   ],
   "ifs_reports": [
@@ -3775,6 +3909,58 @@
       "food_fraud_status": "not_published",
       "data_period": null,
       "recalls_not_reported": [
+        "Viet Nam"
+      ],
+      "period_type": "monthly"
+    },
+    {
+      "id": "2026-nov",
+      "year": 2026,
+      "month": "November",
+      "month_num": 11,
+      "publication_date": "2026-11",
+      "source_url": "https://www.ifs-certification.com/images/ifs_documents/IFS_Trend_Risk_Report_November_2026_EN.pdf",
+      "recalls": {
+        "South Korea": 23,
+        "Denmark": 15,
+        "Greece": 3,
+        "Romania": 2,
+        "Argentina": 0,
+        "Israel": 8,
+        "Czech Rep.": 61,
+        "Singapore": 0,
+        "Luxembourg": 16,
+        "Italy": 74,
+        "New Zealand": 6,
+        "Iceland": 8,
+        "Brazil": 17,
+        "Belgium": 24,
+        "China": 3,
+        "Japan": 67,
+        "Australia": 3,
+        "Finnland": 3,
+        "Poland": 6,
+        "Scotland": 0,
+        "Germany": 22,
+        "Hungary": 8,
+        "Philippines": 7,
+        "USA (FDA)": 3,
+        "Netherlands": 11,
+        "England": 9,
+        "Spain": 3,
+        "Ireland": 11,
+        "Austria": 5,
+        "France": 162,
+        "Slovakia": 2,
+        "Croatia": 6,
+        "USA (USDA)": 3,
+        "Canada": 16
+      },
+      "food_fraud_count": 0,
+      "food_fraud_status": "aggregate",
+      "data_period": null,
+      "recalls_not_reported": [
+        "Türkiye",
         "Viet Nam"
       ],
       "period_type": "monthly"

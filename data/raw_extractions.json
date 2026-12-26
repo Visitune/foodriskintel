@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T03:07:00.132719",
-  "total_reports": 30,
+  "generated_at": "2026-12-26T13:11:01.057520",
+  "total_reports": 31,
   "reused_previous": [],
   "extractions": [
     {
@@ -3820,6 +3820,58 @@
       "food_fraud_status": "not_published",
       "source_url": "https://www.ifs-certification.com/images/ifs_documents/IFS_Trend_Risk_Report_October_2026_EN.pdf",
       "report_id": "ifs-2026-oct"
+    },
+    {
+      "file": "IFS_Trend_Risk_Report_November_2026.pdf",
+      "publication_month": "November",
+      "publication_year": 2026,
+      "data_period": null,
+      "recalls": {
+        "South Korea": 23,
+        "Türkiye": null,
+        "Denmark": 15,
+        "Greece": 3,
+        "Romania": 2,
+        "Argentina": 0,
+        "Israel": 8,
+        "Czech Rep.": 61,
+        "Singapore": 0,
+        "Luxembourg": 16,
+        "Italy": 74,
+        "New Zealand": 6,
+        "Iceland": 8,
+        "Brazil": 17,
+        "Belgium": 24,
+        "China": 3,
+        "Japan": 67,
+        "Australia": 3,
+        "Finnland": 3,
+        "Poland": 6,
+        "Scotland": 0,
+        "Germany": 22,
+        "Hungary": 8,
+        "Philippines": 7,
+        "USA (FDA)": 3,
+        "Netherlands": 11,
+        "England": 9,
+        "Spain": 3,
+        "Ireland": 11,
+        "Austria": 5,
+        "Viet Nam": null,
+        "France": 162,
+        "Slovakia": 2,
+        "Croatia": 6,
+        "USA (USDA)": 3,
+        "Canada": 16
+      },
+      "food_fraud": [],
+      "errors": [
+        "Text month August 2026 differs from filename November 2026 — keeping filename",
+        "Food fraud section is an aggregate JRC summary (no case table) — counted as published"
+      ],
+      "food_fraud_status": "aggregate",
+      "source_url": "https://www.ifs-certification.com/images/ifs_documents/IFS_Trend_Risk_Report_November_2026_EN.pdf",
+      "report_id": "ifs-2026-nov"
     }
   ]
 }
