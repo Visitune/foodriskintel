@@ -7,8 +7,9 @@ export interface Report {
   source_url: string;
   recalls: Record<string, number>;
   food_fraud_count: number;
-  /** "not_published": IFS announced no fraud table that month (never read as 0) */
-  food_fraud_status?: "published" | "not_published" | "not_found";
+  /** "not_published": IFS announced no fraud table that month (never read as 0)
+   *  "aggregate": IFS published an aggregate JRC summary instead of the case table (never read as 0) */
+  food_fraud_status?: "published" | "not_published" | "aggregate" | "not_found";
   /** Month the data refers to, read from the PDF text (often publication month − 1) */
   data_period?: string | null;
   /** Countries shown with "-" on the map (not reported) */

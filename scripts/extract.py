@@ -307,6 +307,14 @@ def extract_from_pdf(pdf_path: Path) -> dict:
         "unable to provide you with a summary of food fraud" in flat_text
         or "summary of food fraud cases has been sketchy" in flat_text
     )
+    # Since November 2026 IFS publishes the fraud section as an aggregate
+    # summary of the JRC Food Fraud Monthly (charts: reported incident entries,
+    # countries, product groups, types of non-compliance) instead of the
+    # case-by-case table — there is no table to extract, and it is NOT a gap.
+    fraud_aggregate = (
+        "spread of food fraud cases by countries and product groups" in flat_text
+        or ("reported incident entries" in flat_text and "types of reported non-compliance" in flat_text)
+    )
     # Optional cross-check: if text month differs, log but keep filename
     period_text = detect_period_from_text(full_text)
     if period_text and (period_text["month"] != result["publication_month"] or period_text["year"] != result["publication_year"]):
@@ -343,6 +351,10 @@ def extract_from_pdf(pdf_path: Path) -> dict:
         result["food_fraud_status"] = "published"
     elif fraud_skipped:
         result["food_fraud_status"] = "not_published"
+    elif fraud_aggregate:
+        # Published, but as an aggregate JRC summary: no case table to extract.
+        result["food_fraud_status"] = "aggregate"
+        result["errors"].append("Food fraud section is an aggregate JRC summary (no case table) — counted as published")
     else:
         result["food_fraud_status"] = "not_found"
         result["errors"].append("Food fraud table not found although not announced as skipped")

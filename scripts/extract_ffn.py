@@ -277,6 +277,21 @@ def main():
     if args.limit:
         reports=reports[:args.limit]
     print(f"Processing {len(reports)} FFN reports...")
+
+    # Cumulative, like extract_jrc.py: an extraction already obtained is never
+    # lost. The EC rate-limits bursts (429) and pdfs/ is empty on every CI run,
+    # so a download failure must not silently drop a month from the dataset.
+    previous={}
+    out_path=Path(args.output)
+    if out_path.exists():
+        try:
+            prev=json.loads(out_path.read_text(encoding="utf-8"))
+            for e in prev.get("extractions", []):
+                previous[(e.get("year"), e.get("month_num"))]=e
+            print(f"Loaded {len(previous)} previous extractions (kept on download failure)")
+        except Exception as ex:
+            print(f"  WARN previous extraction unreadable ({ex}) — starting fresh")
+
     session=requests.Session()
     session.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/131.0"})
 
@@ -294,10 +309,22 @@ def main():
                 print("  retry clean_url")
                 download_pdf(alt, dest, session)
         if not dest.exists():
-            print("  SKIP download failed")
+            prev=previous.get((year, rep["month_num"]))
+            if prev:
+                print("  SKIP download failed - reusing previous extraction")
+                extractions.append(prev)
+            else:
+                print("  SKIP download failed (no previous extraction yet)")
             continue
         print(f"  file {dest.stat().st_size//1024}KB")
         res=extract_from_pdf(dest)
+        if not res.get("text_len"):
+            # Unreadable/corrupt download: never replace good data with an empty month.
+            prev=previous.get((year, rep["month_num"]))
+            if prev and prev.get("text_len"):
+                print("  WARN no text extracted - reusing previous extraction")
+                extractions.append(prev)
+                continue
         res.update({
             "year": year,
             "month": month,
@@ -313,6 +340,14 @@ def main():
                 print(f"  WARN {e}")
         extractions.append(res)
         time.sleep(0.3)
+
+    if args.limit:
+        # --limit is a debugging switch: it must not drop the other months.
+        seen={(e.get("year"), e.get("month_num")) for e in extractions}
+        for k, e in previous.items():
+            if k not in seen:
+                extractions.append(e)
+        extractions.sort(key=lambda e: (e.get("year") or 0, e.get("month_num") or 0))
 
     output={"generated_at": datetime.now().isoformat(), "total_reports": len(extractions), "extractions": extractions}
     Path(args.output).parent.mkdir(parents=True, exist_ok=True)

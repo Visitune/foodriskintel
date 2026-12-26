@@ -49,6 +49,17 @@ def latest_jrc(inventory_path: Path) -> str | None:
     return max((r["months"][-1] for r in reps if r.get("pdf_url")), default=None)
 
 
+def dataset_end(path: Path) -> str | None:
+    """Last month actually present in a built dataset (YYYY-MM), or None."""
+    if not path.exists():
+        return None
+    try:
+        dr = json.loads(path.read_text(encoding="utf-8")).get("date_range") or {}
+        return dr.get("end")
+    except Exception:
+        return None
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--markdown", help="Write a GitHub issue body here when late")
@@ -60,9 +71,11 @@ def main():
     exp = expected_month(today)
     ifs = latest(ROOT / "data" / "inventory.json")
     ffn = latest(ROOT / "data" / "inventory_ffn.json")
-    late = {name: got for name, got in (("IFS", ifs), ("FFN", ffn)) if got is None or got < exp}
+    inv = {"IFS": ifs, "FFN": ffn}
+    late = {name: got for name, got in inv.items() if got is None or got < exp}
     # JRC publishes later and sometimes covers two months: 2 extra months of tolerance
     jrc = latest_jrc(ROOT / "data" / "inventory_jrc.json")
+    inv["JRC"] = jrc
     y, m = map(int, exp.split("-"))
     m -= 2
     if m <= 0:
@@ -70,17 +83,40 @@ def main():
     if jrc is None or jrc < f"{y}-{m:02d}":
         late["JRC"] = jrc
 
+    # A month discovered but not extracted is as missing as a month not
+    # published: compare the inventories with the datasets actually served.
+    # (A failed download used to pass this check while the site lagged behind.)
+    built = {
+        "IFS": dataset_end(ROOT / "data" / "dataset.json"),
+        "FFN": dataset_end(ROOT / "data" / "dataset_ffn.json"),
+        "JRC": dataset_end(ROOT / "data" / "dataset_jrc.json"),
+    }
+    stale = {k: (inv[k], built[k]) for k in inv if inv[k] and built[k] and built[k] < inv[k]}
+
     print(f"Expected latest month: {exp} | IFS: {ifs} | FFN: {ffn} | JRC: {jrc}")
-    if not late:
+    print(f"Built datasets:        IFS {built['IFS']} | FFN {built['FFN']} | JRC {built['JRC']}")
+    if not late and not stale:
         print("Up to date.")
         return 0
 
+    rows = dict(late)
+    for k, (discovered, _built) in stale.items():
+        rows.setdefault(k, discovered)
     lines = [
         f"Le dernier rapport attendu est **{exp}** (vérification du {today.isoformat()}).",
         "",
         "| Source | Dernier mois disponible |",
         "|---|---|",
-    ] + [f"| {k} | {v or 'aucun'} |" for k, v in late.items()]
+    ] + [f"| {k} | {v or 'aucun'} |" for k, v in rows.items()]
+    if stale:
+        lines += [
+            "",
+            "### Rapport découvert mais non extrait",
+            "Le rapport est bien listé par la source mais il est absent du dataset publié : le téléchargement ou l'extraction a échoué (rate-limiting EC, mise en page du PDF modifiée…).",
+            "",
+            "| Source | Dernier mois extrait | Dernier mois découvert |",
+            "|---|---|---|",
+        ] + [f"| {k} | {v[1]} | {v[0]} |" for k, v in stale.items()]
     if "IFS" in late:
         lines += [
             "",

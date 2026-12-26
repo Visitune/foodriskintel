@@ -177,7 +177,9 @@ export default function Overview({ data, ffn, cross, lang }: { data: Dataset; ff
                     {r.month} {r.year}
                   </td>
                   <td>{Object.keys(r.recalls).length}</td>
-                  <td>{r.food_fraud_count}</td>
+                  <td>
+                    {r.food_fraud_status && r.food_fraud_status !== "published" ? "—" : r.food_fraud_count}
+                  </td>
                 </tr>
               ))}
           </tbody>

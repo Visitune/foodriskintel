@@ -35,6 +35,8 @@ def check_ifs():
             warnings.append(f"IFS {rep['id']}: USA (USDA) missing")
         if rep.get("food_fraud_status") == "not_found":
             errors.append(f"IFS {rep['id']}: fraud table not found and not announced as skipped")
+        elif rep.get("food_fraud_status") == "aggregate":
+            warnings.append(f"IFS {rep['id']}: fraud section published as an aggregate JRC summary (no case table)")
 
     for c in ifs["food_fraud"]:
         if "\n" in c["product_normalized"] or "\n" in c["country_normalized"]:

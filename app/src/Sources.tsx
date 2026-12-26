@@ -114,7 +114,9 @@ export default function Sources({ data, lang }: { data: Dataset; lang: Lang }) {
               <tr key={r.id}>
                 <td>{r.month} {r.year}</td>
                 <td>{Object.keys(r.recalls).length}</td>
-                <td>{r.food_fraud_count}</td>
+                <td>
+                  {r.food_fraud_status && r.food_fraud_status !== "published" ? "—" : r.food_fraud_count}
+                </td>
               </tr>
             ))}
           </tbody>
